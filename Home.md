@@ -11,6 +11,10 @@ Youhao Zhao - youhaozhao\
 Youjia Zhao - stanley-zhao\
 Zoha Azam - zhA-zam
 ***
+## Meetings
+* [Meeting 1](Meeting-1)
+
+***
 ## Project Part 2 Deliverables
 The following components are for project part 2.
 1. [Product Backlog](https://github.com/CMPUT301W26matrix/lottery/wiki/Product-Backlog)
