@@ -9,8 +9,8 @@ Story points are assessed on a scale from 1 to 10
 
 The backlog will evolve as the project progresses.
 
-|  ID  | User Story | Story Points | Risk Level |  Release  |
-|------|------------|--------------|------------|-----------|
+| ID | User Story | Story Points | Risk Level | Release |
+|----|------------|--------------|------------|---------|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | Half-way |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | Half-way |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | Later |
@@ -51,11 +51,11 @@ The backlog will evolve as the project progresses.
 | US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 8 | Medium | Half-way |
 | US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | 7 | Medium | Later |
 |  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-
+| US 03.01.01 | As an administrator, I want to be able to remove events | 9 | High | Later |
+| US 03.02.01 | As an administrator, I want to be able to remove profiles | 9 | High | Later |
+| US 03.03.01 | As an administrator, I want to be able to remove images | 9 | High | Later |
+| US 03.04.01 | As an administrator, I want to be able to browse events | 8 | Medium | Half-way |
+| US 03.05.01 | As an administrator, I want to be able to browse profiles | 8 | Medium | Half-way |
+| US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary | 8 | Medium | Half-way |
+| US 03.07.01 | As an administrator I want to remove organizers that violate app policy | 9 | High | Half-way |
+| US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | 7 | medium | Later |
