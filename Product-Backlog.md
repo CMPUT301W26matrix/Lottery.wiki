@@ -22,4 +22,16 @@ The backlog will evolve as the project progresses.
 | US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) | 7 | Medium | Half-way |
 | US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 7 | Medium | Half-way |
 | US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins | 4 | Medium | Later |
+| US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up | 8 | High | Half-way |
+| US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event | 10 | Medium | Half-way |
+| US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 8 | Medium | Half-way |
+| US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event | 2 | Medium | Later |
+| US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process | 7 | Medium | Later |
+| US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code | 9 | High | Half-way |
+| US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 9 | Medium | Half-way |
+| US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 7 | High | Later |
+|  |  |  |  |  |
+| US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | Half-way |
+| US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | Half-way |
+| US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | Later |
 
