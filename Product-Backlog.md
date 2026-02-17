@@ -3,9 +3,9 @@
 This product backlog describes the initial set of user stories for the Lottery Event Application. 
 Each user story represents a functional requirement from the perspective of a user role (entrant, organizer, or admin).
 
-Risk level represent the estimated implementation effort, while story points reflect the importance of the feature to the core functionality of the application and anticipated challenges for Project Part 3 implementation.
+Risk level represents the technical and implementation risks associated with each feature, including uncertainty, system integration complexity, and potential development challenges.
 
-Story points are assessed on a scale from 1 to 10
+Story points reflect the relative implementation effort and importance of the feature to the core functionality of the application, assessed on a scale from 1 to 10.
 
 The backlog will evolve as the project progresses.
 
@@ -58,4 +58,4 @@ The backlog will evolve as the project progresses.
 | US 03.05.01 | As an administrator, I want to be able to browse profiles | 8 | Medium | Half-way |
 | US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary | 8 | Medium | Half-way |
 | US 03.07.01 | As an administrator I want to remove organizers that violate app policy | 9 | High | Half-way |
-| US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | 7 | medium | Later |
+| US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | 7 | Medium | Later |
