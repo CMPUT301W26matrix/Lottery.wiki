@@ -5,19 +5,21 @@ Each user story represents a functional requirement from the perspective of a us
 
 Risk level represent the estimated implementation effort, while story points reflect the importance of the feature to the core functionality of the application and anticipated challenges for Project Part 3 implementation.
 
+Story points are assessed on a scale from 1 to 10
+
 The backlog will evolve as the project progresses.
 
 | ID | User Story | Story Points | Risk Level | Release |
 |----|------------|--------------|------------|---------|
-| US-01 | As an entrant, I want to create an account so that I can join events. | 3 | High | Half-way |
-| US-02 | As an entrant, I want to scan a QR code to join an event waitlist so that I can participate in the event. | 5 | High | Half-way |
-| US-03 | As an entrant, I want to view events I have joined so that I can track my participation. | 2 | Medium | Later |
-| US-04 | As an entrant, I want to leave an event waitlist so that I can withdraw from participation. | 2 | Medium | Later |
-| US-05 | As an organizer, I want to create an event so that entrants can join it. | 3 | High | Half-way |
-| US-06 | As an organizer, I want to update event details so that event information remains accurate. | 3 | Medium | Later |
-| US-07 | As an organizer, I want to view the list of entrants so that I can monitor participation. | 3 | Medium | Half-way |
-| US-08 | As an organizer, I want to close an event so that no more entrants can join. | 3 | Medium | Later |
-| US-09 | As an admin, I want to run a lottery for an event so that winners are selected fairly. | 5 | High | Half-way |
-| US-10 | As an admin, I want to manage selected entrants so that event capacity is maintained. | 4 | High | Later |
-| US-11 | As an admin, I want to remove invalid entrants so that the event remains fair and organized. | 3 | Medium | Later |
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | Half-way |
+| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | Half-way |
+| US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | Later |
+| US 01.01.04 | As an entrant, I want to filter events based on my interests and availability | 5 | Medium | Later |
+| US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | 8 | High | Later |
+| US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | 7 | Medium | Later |
+| US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not | 5 | Medium | Later |
+| US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app | 6 | High | Later |
+| US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) | 7 | Medium | Half-way |
+| US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 7 | Medium | Half-way |
+| US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins | 4 | Medium | Later |
 
