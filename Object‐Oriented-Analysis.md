@@ -36,27 +36,19 @@
 | 1. remove events/profiles/images/organizers   | Text        |
 | 2. view events/profiles/images/logs of all notifications sent to entrants by organizers||
 ***
-|       |  |
+|  5.     |  Event|
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| Paragraph   | Text        |
+| 1. store info(name, description, a time and place, registration start time and end time, optional promotional poster(url), organizer, entrants, attendees (accepted), price per person, topic(faciliate filter by interests), event capacity)   | Text        |
+| 2. store waiting list  and status(non-invited/invited/cancelled/accepted)||
 ***
-|       |  |
+|   6.    |  SamplingService|
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| Paragraph   | Text        |
+| 1. provide an algorithm to fairly sample an invitation list given the waiting list and capacity  | Event(call it to get invitation list when registration end)       |
 ***
-|       |  |
+|    7.   | WaitingList |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| Paragraph   | Text        |
-***
-|       |  |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| Paragraph   | Text        |
-***
-|       |  |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| Paragraph   | Text        |
+| 1. add/delete entrant   | Text        |
+| 2. provide capacity check when adding a new entrant||
