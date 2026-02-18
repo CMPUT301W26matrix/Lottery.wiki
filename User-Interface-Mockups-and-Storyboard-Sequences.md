@@ -14,6 +14,7 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 <img width="1180" height="750" alt="Entrant User Role UI Screen Descriptions (6)" src="https://github.com/user-attachments/assets/0ee094bc-85c1-4dcc-94a7-566749208adf" />
 
 ### Organizer User Role UI Screen Descriptions
+<img width="448" height="704" alt="image" src="https://github.com/user-attachments/assets/e219fafd-5050-42d9-8f53-5ad8094c6371" />
 
 
 
