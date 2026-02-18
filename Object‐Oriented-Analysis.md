@@ -1,1 +1,42 @@
-PAGE RESERVED FOR :Object-Oriented Analysis
+| 1      |  User |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. Store a unique id number||
+| 2. Record profile info(like name, email and phone number)| Text        |
+| 3. password(encrypted by SHA 256)        | Text        |
+| 4. store device info( to identified by user's device)||
+***
+| 2      | Entrant |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. store waiting list that the entrant registered for   | Text        |
+| 2. join/leave waiting list||
+| 3. accept/decline the invitation||
+| 4. manage notification preferrence(via email, message or app)||
+
+***
+| 3      | Organizer |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. create event and generate QR code, upload/update poster  | Text        |
+| 2. set a registration period for created event||
+| 3. view entrants in the list(text and visual)||
+| 4. manage notification preferrence(via email, message or app)||
+| 5. enable/disable the geolocation requirement||
+| 6. notify entrants on specific point(e.g. won the lottery/selected/cancelled/final registered)||
+| 7. view a list of all chosen entrants who are invited to apply/cancelled/finally registered||
+| 8. export final list in CSV format||
+| 9. cancel entrants that did not sign up for the event||
+| 10. set number of attendees for sampling||
+| 11. draw a replacement applicant when a elected applicant cancels/rejects.||
+***
+| 4.      |  Admin|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. remove events/profiles/images/organizers   | Text        |
+| 2. view events/profiles/images/logs of all notifications sent to entrants by organizers||
+***
+| Event      |  |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| Paragraph   | Text        |
