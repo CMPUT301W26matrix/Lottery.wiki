@@ -3,9 +3,9 @@
 This product backlog describes the initial set of user stories for the Lottery Event Application. 
 Each user story represents a functional requirement from the perspective of a user role (entrant, organizer, or admin).
 
-Risk level represents the technical and implementation risks associated with each feature, including uncertainty, system integration complexity, and potential development challenges.
+Risk level represents the relative implementation effort and importance of the feature to the core functionality of the application.
 
-Story points reflect the relative implementation effort and importance of the feature to the core functionality of the application, assessed on a scale from 1 to 10.
+Story points reflect the technical and implementation risks associated with each feature, including uncertainty, system integration complexity, and potential development challenges. Assessed on a scale from 1 to 10.
 
 The backlog will evolve as the project progresses.
 
@@ -18,18 +18,18 @@ The backlog will evolve as the project progresses.
 | US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | 8 | High | Later |
 | US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | 7 | Medium | Later |
 | US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not | 5 | Medium | Later |
-| US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app | 6 | High | Later |
+| US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app | 8| Medium | Later |
 | US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) | 7 | Medium | Half-way |
 | US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 7 | Medium | Half-way |
 | US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins | 4 | Medium | Later |
 | US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up | 8 | High | Later |
-| US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event | 10 | Medium | Half-way |
-| US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 8 | Medium | Half-way |
-| US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event | 2 | Medium | Later |
+| US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event | 6 | High | Half-way |
+| US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 6 | High | Half-way |
+| US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event | 5 | Low | Later |
 | US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process | 7 | Medium | Later |
 | US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code | 9 | High | Half-way |
-| US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 9 | Medium | Half-way |
-| US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 7 | High | Later |
+| US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 6 | High | Half-way |
+| US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 9 | Medium | Later |
 |  |  |  |  |  |
 | US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | Half-way |
 | US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | Half-way |
@@ -40,22 +40,22 @@ The backlog will evolve as the project progresses.
 | US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 7 | Medium | Half-way |
 | US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants | 6 | Medium | Half-way |
 | US 02.05.01 | As an organizer I want to send a notification to chosen entrants to sign up for events. | 8 | High | Half-way |
-| US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 10 | Medium | Half-way |
+| US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 7 | High | Half-way |
 | US 02.05.03 | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation | 8 | High | Later |
-| US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply | 4 | Low | Later |
-| US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants | 3 | Medium | Later |
-| US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event | 8 | Low | Half-way |
-| US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event | 6 | High | Half-way |
-| US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format | 5 | Low | Later |
+| US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply | 3 | Medium | Later |
+| US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants | 3 | Low | Later |
+| US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event | 3 | High | Half-way |
+| US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event | 8 | Medium | Half-way |
+| US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format | 3 | Medium | Later |
 | US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | 7 | Medium | Later |
-| US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 8 | Medium | Half-way |
+| US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 7 | Medium | Half-way |
 | US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | 7 | Medium | Later |
 |  |  |  |  |  |
 | US 03.01.01 | As an administrator, I want to be able to remove events | 9 | High | Later |
 | US 03.02.01 | As an administrator, I want to be able to remove profiles | 9 | High | Later |
 | US 03.03.01 | As an administrator, I want to be able to remove images | 9 | High | Later |
-| US 03.04.01 | As an administrator, I want to be able to browse events | 8 | Medium | Half-way |
-| US 03.05.01 | As an administrator, I want to be able to browse profiles | 8 | Medium | Half-way |
-| US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary | 8 | Medium | Half-way |
+| US 03.04.01 | As an administrator, I want to be able to browse events | 7 | High | Half-way |
+| US 03.05.01 | As an administrator, I want to be able to browse profiles | 7 | High| Half-way |
+| US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary | 7 | High | Half-way |
 | US 03.07.01 | As an administrator I want to remove organizers that violate app policy | 9 | High | Half-way |
 | US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | 7 | Medium | Later |
