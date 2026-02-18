@@ -36,7 +36,27 @@
 | 1. remove events/profiles/images/organizers   | Text        |
 | 2. view events/profiles/images/logs of all notifications sent to entrants by organizers||
 ***
-| Event      |  |
+|       |  |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| Paragraph   | Text        |
+***
+|       |  |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| Paragraph   | Text        |
+***
+|       |  |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| Paragraph   | Text        |
+***
+|       |  |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| Paragraph   | Text        |
+***
+|       |  |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
 | Paragraph   | Text        |
