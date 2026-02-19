@@ -16,7 +16,8 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 ### Organizer User Role UI Screen Descriptions
 
 <img width="1847" height="1805" alt="Frame 26" src="https://github.com/user-attachments/assets/13ad984d-c0a4-42bf-a2b9-a473f976df8f" />
-<img width="1526" height="1849" alt="CREate event" src="https://github.com/user-attachments/assets/6b1e88aa-2eba-452a-bb0e-5750f34cce50" />
+<img width="1408" height="1780" alt="Frame 26 (1)" src="https://github.com/user-attachments/assets/648587ee-d5c4-4f68-bb82-d003cf8a705c" />
+
 
 
 ### Admin User Role UI Screen Descriptions
