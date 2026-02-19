@@ -15,9 +15,7 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 
 ### Organizer User Role UI Screen Descriptions
 
-
-
-
+<img width="2197" height="1941" alt="sign in" src="https://github.com/user-attachments/assets/6a2ad3e1-a345-4efd-9c6f-0641ba07d1c4" />
 
 
 ### Admin User Role UI Screen Descriptions
