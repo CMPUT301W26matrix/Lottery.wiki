@@ -1,16 +1,16 @@
 | 1      |  User |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. Store a unique id number||
-| 2. Record profile info(like name, email and phone number)| Text        |
-| 3. password(encrypted by SHA 256)        | Text        |
-| 4. store device info( to identified by user's device)||
+| 1. Store a unique id number| Entrant |
+| 2. Record profile info(like name, email and phone number)| Organizer        |
+| 3. password(encrypted by SHA 256)        | Admin        |
+| 4. store device info( to identified by user's device)| Notification |
 ***
 | 2      | Entrant |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. store waiting list that the entrant registered for   | Text        |
-| 2. join/leave waiting list||
+| 1. store waiting list that the entrant registered for   | User        |
+| 2. join/leave waiting list| Event |
 | 3. accept/decline the invitation||
 | 4. manage notification preferrence(via email, message or app)||
 
