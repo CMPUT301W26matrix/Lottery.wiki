@@ -52,3 +52,13 @@
 | Responsibilities      | Collaborators    |
 | 1. add/delete entrant   | Text        |
 | 2. provide capacity check when adding a new entrant||
+
+
+|    8.   | Notification |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. Send notifications to user (win /lose /cancelled /updates   | User        |
+| 2. Notification Preference (email/app/message) |Entrant    |
+| 3. Receive request from Organizer to notify entrants  | Organizer   |
+| 4. Trigger notifications after sampling results    | Sampling Service |
+| 5. Keep record of sent notifications (for admin logs) | Event   |
