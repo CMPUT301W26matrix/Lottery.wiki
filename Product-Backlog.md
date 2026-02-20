@@ -11,9 +11,9 @@ The backlog will evolve as the project progresses.
 
 | ID | User Story | Story Points | Risk Level | Release |
 |----|------------|--------------|------------|---------|
-| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | Half-way |
-| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | Half-way |
-| US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | Later |
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | [#2](https://github.com/CMPUT301W26matrix/lottery/issues/2) |
+| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | [#3](https://github.com/CMPUT301W26matrix/lottery/issues/3) |
+| US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | [#4](https://github.com/CMPUT301W26matrix/lottery/issues/4) |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability | 5 | Medium | Later |
 | US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | 8 | High | Later |
 | US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | 7 | Medium | Later |
