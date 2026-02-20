@@ -13,6 +13,19 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 <img width="1601" height="660" alt="Entrant User Role UI Screen Descriptions (5)" src="https://github.com/user-attachments/assets/e71d44d2-0253-45d5-b205-6e39ddc57b7e" />
 <img width="1180" height="750" alt="Entrant User Role UI Screen Descriptions (6)" src="https://github.com/user-attachments/assets/0ee094bc-85c1-4dcc-94a7-566749208adf" />
 
+### Entrant User Role UI Storyboard Sequences
+
+<img width="1410" height="777" alt="Entrant Storyboard (1)" src="https://github.com/user-attachments/assets/cb37d1b8-fdb1-4deb-9307-545fb2ce682c" />
+<img width="1863" height="670" alt="Entrant Storyboard (2)" src="https://github.com/user-attachments/assets/4bea26f2-37f2-4713-9d32-2a5ac626e24a" />
+<img width="1352" height="770" alt="Entrant Storyboard (3)" src="https://github.com/user-attachments/assets/bf64fbd4-fd0a-4cd1-bda6-c7a60a08c479" />
+<img width="1235" height="879" alt="Entrant Storyboard (4)" src="https://github.com/user-attachments/assets/f4a971f7-1c14-4410-8195-f5193e7274d4" />
+<img width="1826" height="776" alt="Entrant Storyboard (5)" src="https://github.com/user-attachments/assets/359b0a13-701f-4b23-80b1-7e86865da77f" />
+<img width="1366" height="795" alt="Entrant Storyboard (6)" src="https://github.com/user-attachments/assets/b4c61747-f0ef-4fe0-b627-a4c540529dc8" />
+<img width="1376" height="787" alt="Entrant Storyboard (7)" src="https://github.com/user-attachments/assets/6bb5a998-36e3-4058-b6ae-0beb57a4fe7f" />
+<img width="1318" height="782" alt="Entrant Storyboard (8)" src="https://github.com/user-attachments/assets/fa9cd1c7-0e12-450f-82ff-bffdbdd942fd" />
+<img width="1317" height="770" alt="Entrant Storyboard (9)" src="https://github.com/user-attachments/assets/cf28ae78-0666-4b27-8e41-8fa0f20c88e7" />
+<img width="873" height="783" alt="Entrant Storyboard (10)" src="https://github.com/user-attachments/assets/fc542894-b87b-48a1-8275-8be926cc5ec2" />
+
 ### Organizer User Role UI Storyboard Sequences
 
 <img width="1847" height="1805" alt="Frame 26" src="https://github.com/user-attachments/assets/13ad984d-c0a4-42bf-a2b9-a473f976df8f" />
