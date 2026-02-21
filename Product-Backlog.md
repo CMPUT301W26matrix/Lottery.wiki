@@ -1,5 +1,10 @@
-## Product Backlog
+# Product Backlog
+**Quick Jump By Clicking**
+- [Entrant's User Story](#entrants-user-story)
+- [Organizer's User Story](#organizers-user-story)
+- [Administrator's User Story](#administrators-user-story)
 
+## Introduction
 This product backlog describes the initial set of user stories for the Lottery Event Application. 
 Each user story represents a functional requirement from the perspective of a user role (entrant, organizer, or admin).
 
@@ -9,6 +14,8 @@ Story points reflect the technical and implementation risks associated with each
 
 The backlog will evolve as the project progresses.
 
+
+## Entrant's User Story
 | ID | User Story | Story Points | Risk Level | Release |
 |----|------------|--------------|------------|---------|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | [#2](https://github.com/CMPUT301W26matrix/lottery/issues/2) |
@@ -30,7 +37,10 @@ The backlog will evolve as the project progresses.
 | US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code | 9 | High | Half-way |
 | US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 6 | High | Half-way |
 | US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 9 | Medium | Later |
-|  |  |  |  |  |
+
+## Organizer's User Story
+| ID | User Story | Story Points | Risk Level | Release |
+|----|------------|--------------|------------|---------|
 | US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | [#15](https://github.com/CMPUT301W26matrix/lottery/issues/15) |
 | US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | [#16](https://github.com/CMPUT301W26matrix/lottery/issues/16) |
 | US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | [#17](https://github.com/CMPUT301W26matrix/lottery/issues/17) |
@@ -50,7 +60,10 @@ The backlog will evolve as the project progresses.
 | US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | 7 | Medium | Later |
 | US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 7 | Medium | Half-way |
 | US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | 7 | Medium | Later |
-|  |  |  |  |  |
+
+## Administrator's User Story
+| ID | User Story | Story Points | Risk Level | Release |
+|----|------------|--------------|------------|---------|
 | US 03.01.01 | As an administrator, I want to be able to remove events | 9 | High | [#7](https://github.com/CMPUT301W26matrix/lottery/issues/7) |
 | US 03.02.01 | As an administrator, I want to be able to remove profiles | 9 | High | [#8](https://github.com/CMPUT301W26matrix/lottery/issues/8) |
 | US 03.03.01 | As an administrator, I want to be able to remove images | 9 | High | [#9](https://github.com/CMPUT301W26matrix/lottery/issues/9) |
