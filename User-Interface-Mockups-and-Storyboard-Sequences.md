@@ -15,8 +15,8 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 
 ### Entrant User Role UI Storyboard Sequences
 
-<img width="1410" height="777" alt="Entrant Storyboard (1)" src="https://github.com/user-attachments/assets/cb37d1b8-fdb1-4deb-9307-545fb2ce682c" />
-<img width="1863" height="670" alt="Entrant Storyboard (2)" src="https://github.com/user-attachments/assets/4bea26f2-37f2-4713-9d32-2a5ac626e24a" />
+<img width="1243" height="713" alt="Entrant Storyboard (1)" src="https://github.com/user-attachments/assets/05f53104-5c87-441d-8177-150c5229cc28" />
+<img width="1698" height="670" alt="Entrant Storyboard (2)" src="https://github.com/user-attachments/assets/bf0dc3f9-b79b-4117-9a54-905175557d1a" />
 <img width="1352" height="770" alt="Entrant Storyboard (3)" src="https://github.com/user-attachments/assets/bf64fbd4-fd0a-4cd1-bda6-c7a60a08c479" />
 <img width="1235" height="879" alt="Entrant Storyboard (4)" src="https://github.com/user-attachments/assets/f4a971f7-1c14-4410-8195-f5193e7274d4" />
 <img width="1826" height="776" alt="Entrant Storyboard (5)" src="https://github.com/user-attachments/assets/359b0a13-701f-4b23-80b1-7e86865da77f" />
