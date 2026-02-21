@@ -31,11 +31,11 @@ The backlog will evolve as the project progresses.
 | US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 6 | High | Half-way |
 | US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 9 | Medium | Later |
 |  |  |  |  |  |
-| US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | Half-way |
-| US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | Half-way |
-| US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | Later |
-| US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from | 9 | High | Later |
-| US 02.02.03 | As an organizer I want to enable or disable the geolocation requirement for my event | 6 | Medium | Later |
+| US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | [#15](https://github.com/CMPUT301W26matrix/lottery/issues/15) |
+| US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | [#16](https://github.com/CMPUT301W26matrix/lottery/issues/16) |
+| US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | [#17](https://github.com/CMPUT301W26matrix/lottery/issues/17) |
+| US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from | 9 | High | [#18](https://github.com/CMPUT301W26matrix/lottery/issues/18) |
+| US 02.02.03 | As an organizer I want to enable or disable the geolocation requirement for my event | 6 | Medium | [#19](https://github.com/CMPUT301W26matrix/lottery/issues/19) |
 | US 02.03.01 | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 7 | Medium | Later |
 | US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 7 | Medium | Half-way |
 | US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants | 6 | Medium | Half-way |
