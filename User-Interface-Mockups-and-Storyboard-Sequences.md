@@ -2,7 +2,7 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 
 ### General User Role UI Screen Descriptions
 
-<img width="1403" height="673" alt="Common User Role UI Screen Descriptions" src="https://github.com/user-attachments/assets/bccd240c-486c-419f-bc7c-2aae93adbba0" />
+<img width="1222" height="720" alt="Common User Role UI Screen Descriptions" src="https://github.com/user-attachments/assets/5e67beee-88ba-4ca0-aa08-4b57f2a68745" />
 
 ### Entrant User Role UI Screen Descriptions
 
