@@ -18,9 +18,9 @@ The backlog will evolve as the project progresses.
 ## Entrant's User Story
 | ID | User Story | Story Points | Risk Level | Release |
 |----|------------|--------------|------------|---------|
-| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | Half-way |
-| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | Half-way |
-| US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | Later|
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | [#2](https://github.com/CMPUT301W26matrix/lottery/issues/2) |
+| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | [#3](https://github.com/CMPUT301W26matrix/lottery/issues/3) |
+| US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | [#4](https://github.com/CMPUT301W26matrix/lottery/issues/4) |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability | 5 | Medium | Later |
 | US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | 8 | High | Later |
 | US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | 7 | Medium | Later |
@@ -41,13 +41,13 @@ The backlog will evolve as the project progresses.
 ## Organizer's User Story
 | ID | User Story | Story Points | Risk Level | Release |
 |----|------------|--------------|------------|---------|
-| US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | Half-way |
-| US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | Half-way |
-| US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | Half-way |
-| US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from | 9 | High | Later |
-| US 02.02.03 | As an organizer I want to enable or disable the geolocation requirement for my event | 6 | Medium | Later |
-| US 02.03.01 | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 7 | Medium | Later |
-| US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 7 | Medium | Half-way |
+| US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | [#15](https://github.com/CMPUT301W26matrix/lottery/issues/15) |
+| US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | [#16](https://github.com/CMPUT301W26matrix/lottery/issues/16) |
+| US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | [#17](https://github.com/CMPUT301W26matrix/lottery/issues/17) |
+| US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from | 9 | High | [#18](https://github.com/CMPUT301W26matrix/lottery/issues/18) |
+| US 02.02.03 | As an organizer I want to enable or disable the geolocation requirement for my event | 6 | Medium | [#19](https://github.com/CMPUT301W26matrix/lottery/issues/19) |
+| US 02.03.01 | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 7 | Medium | [#20](https://github.com/CMPUT301W26matrix/lottery/issues/20) |
+| US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 7 | Medium | [#21](https://github.com/CMPUT301W26matrix/lottery/issues/21) |
 | US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants | 6 | Medium | [#22](https://github.com/CMPUT301W26matrix/lottery/issues/22) |
 | US 02.05.01 | As an organizer I want to send a notification to chosen entrants to sign up for events. | 8 | High |[#6](https://github.com/CMPUT301W26matrix/lottery/issues/6) |
 | US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 7 | High | Half-way |
