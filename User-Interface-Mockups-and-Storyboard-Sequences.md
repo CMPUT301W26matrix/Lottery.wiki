@@ -31,7 +31,7 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 
 ### Organizer User Role UI Storyboard Sequences
 
-<img width="487" height="512" alt="image" src="https://github.com/user-attachments/assets/193b94dd-5a30-40c7-854f-0eb0696d0ea7" />
+<img width="1400" height="1800" alt="image" src="https://github.com/user-attachments/assets/193b94dd-5a30-40c7-854f-0eb0696d0ea7" />
 
 <img width="1408" height="1780" alt="Frame 26 (1)" src="https://github.com/user-attachments/assets/648587ee-d5c4-4f68-bb82-d003cf8a705c" />
 <img width="1354" height="1829" alt="location" src="https://github.com/user-attachments/assets/68faaa7f-3175-4c94-827c-92aee23894d4" />
