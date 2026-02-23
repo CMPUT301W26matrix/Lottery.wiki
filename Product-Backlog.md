@@ -71,4 +71,4 @@ The backlog will evolve as the project progresses.
 | US 03.05.01 | As an administrator, I want to be able to browse profiles | 7 | High| [#11](https://github.com/CMPUT301W26matrix/lottery/issues/11) |
 | US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary | 7 | High | [#12](https://github.com/CMPUT301W26matrix/lottery/issues/12) |
 | US 03.07.01 | As an administrator I want to remove organizers that violate app policy | 9 | High | [#13](https://github.com/CMPUT301W26matrix/lottery/issues/13) |
-| US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | 7 | Medium | [#14](https://github.com/CMPUT301W26matrix/lottery/issues/14) |
+| US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | 7 | Medium | Later |
