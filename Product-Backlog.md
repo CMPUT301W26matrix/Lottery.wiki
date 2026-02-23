@@ -47,7 +47,7 @@ The backlog will evolve as the project progresses.
 | US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from | 9 | High | Later [#18](https://github.com/CMPUT301W26matrix/lottery/issues/18) |
 | US 02.02.03 | As an organizer I want to enable or disable the geolocation requirement for my event | 6 | Medium | Later [#19](https://github.com/CMPUT301W26matrix/lottery/issues/19) |
 | US 02.03.01 | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 7 | Medium | Later [#20](https://github.com/CMPUT301W26matrix/lottery/issues/20) |
-| US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 7 | Medium | [#21](https://github.com/CMPUT301W26matrix/lottery/issues/21) |
+| US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 7 | Medium | Half-way [#21](https://github.com/CMPUT301W26matrix/lottery/issues/21) |
 | US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants | 6 | Medium | Half-way [#22](https://github.com/CMPUT301W26matrix/lottery/issues/22) |
 | US 02.05.01 | As an organizer I want to send a notification to chosen entrants to sign up for events. | 8 | High |[#6](https://github.com/CMPUT301W26matrix/lottery/issues/6) |
 | US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 7 | High | Half-way |
