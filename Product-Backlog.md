@@ -50,7 +50,7 @@ The backlog will evolve as the project progresses.
 | US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 7 | Medium | Half-way [#21](https://github.com/CMPUT301W26matrix/lottery/issues/21) |
 | US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants | 6 | Medium | Half-way [#22](https://github.com/CMPUT301W26matrix/lottery/issues/22) |
 | US 02.05.01 | As an organizer I want to send a notification to chosen entrants to sign up for events. | 8 | High |[#6](https://github.com/CMPUT301W26matrix/lottery/issues/6) |
-| US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 7 | High | Half-way |
+| US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 7 | High | Half-way[#23](https://github.com/CMPUT301W26matrix/lottery/issues/23)|
 | US 02.05.03 | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation | 8 | High | [#6](https://github.com/CMPUT301W26matrix/lottery/issues/6) |
 | US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply | 3 | Medium | Later |
 | US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants | 3 | Low | Later |
