@@ -1,5 +1,5 @@
 # Welcome to the lottery wiki! 🥳
-
+https://github.com/CMPUT301W26matrix/lottery/wiki/_new
 ## Team Members:
 Henil Patel - Henil052\
 Subhana Khan - subhanak1\
@@ -10,6 +10,8 @@ Zoha Azam - zhA-zam
 
 ## Meetings
 * [Meeting 1](Meeting-1)
+* [Meeting 2](Meeting-2)
+* [Meeting 3](Meeting-3)
 
 ## Project Part 2 Deliverables
 The following components are for project part 2.
