@@ -54,7 +54,7 @@ The backlog will evolve as the project progresses.
 | US 02.05.03 | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation | 8 | High | [#6](https://github.com/CMPUT301W26matrix/lottery/issues/6) |
 | US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply | 3 | Medium | Later |
 | US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants | 3 | Low | Later |
-| US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event | 3 | High | Half-way |
+| US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event | 5 | High | Half-way |
 | US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event | 8 | Medium | Half-way |
 | US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format | 3 | Medium | Later |
 | US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | 7 | Medium | Later |
