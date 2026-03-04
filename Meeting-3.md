@@ -4,7 +4,7 @@
 
 ## Attendance
 
-- [ ] Subhana Khan (Reasonable Absence)
+- [x] Subhana Khan 
 - [x] Henil Patel  
 - [x] Taocheng Wang  
 - [x] Youhao Zhao 
