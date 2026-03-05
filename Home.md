@@ -1,5 +1,5 @@
 # Welcome to the lottery wiki! 🥳
-https://github.com/CMPUT301W26matrix/lottery/wiki/_new
+
 ## Team Members:
 Henil Patel - Henil052\
 Subhana Khan - subhanak1\
