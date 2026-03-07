@@ -26,8 +26,8 @@ The backlog will evolve as the project progresses.
 | US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | 7 | Medium | Later |
 | US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not | 5 | Medium | Later |
 | US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app | 8| Medium | Later |
-| US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) | 7 | Medium | Half-way |
-| US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 7 | Medium | Half-way |
+| US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) | 7 | Medium | Half-way [#30](https://github.com/CMPUT301W26matrix/lottery/issues/30) |
+| US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 7 | Medium | Half-way [#31](https://github.com/CMPUT301W26matrix/lottery/issues/31) |
 | US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins | 4 | Medium | Later |
 | US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up | 8 | High | Later |
 | US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event | 6 | High | Half-way |
