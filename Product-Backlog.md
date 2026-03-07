@@ -30,7 +30,7 @@ The backlog will evolve as the project progresses.
 | US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 7 | Medium | Half-way [#31](https://github.com/CMPUT301W26matrix/lottery/issues/31) |
 | US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins | 4 | Medium | Later |
 | US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up | 8 | High | Later |
-| US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event | 6 | High | Half-way |
+| US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event | 6 | High | Half-way [#35](https://github.com/CMPUT301W26matrix/lottery/issues/35)|
 | US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 6 | High | Half-way |
 | US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event | 5 | Low | Later |
 | US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process | 7 | Medium | Later |
