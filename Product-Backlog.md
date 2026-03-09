@@ -34,9 +34,9 @@ The backlog will evolve as the project progresses.
 | US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 6 | High | Half-way [#36](https://github.com/CMPUT301W26matrix/lottery/issues/36)|
 | US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event | 5 | Low | Later |
 | US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process | 7 | Medium | Later |
-| US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code | 9 | High | Half-way |
-| US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 6 | High | Half-way |
-| US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 9 | Medium | Later |
+| US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code | 9 | High | Half-way [#37](https://github.com/CMPUT301W26matrix/Lottery/issues/37) |
+| US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 6 | High | Half-way [#38](https://github.com/CMPUT301W26matrix/Lottery/issues/38) |
+| US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 9 | Medium | Later [#41](https://github.com/CMPUT301W26matrix/Lottery/issues/41) |
 
 ## Organizer's User Story
 | ID | User Story | Story Points | Risk Level | Release |
