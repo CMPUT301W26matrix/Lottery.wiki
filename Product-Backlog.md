@@ -55,11 +55,11 @@ The backlog will evolve as the project progresses.
 | US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply | 3 | Medium | Later [#24](https://github.com/CMPUT301W26matrix/lottery/issues/24)|
 | US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants | 3 | Low | Later [#25](https://github.com/CMPUT301W26matrix/lottery/issues/25)|
 | US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event | 5 | High | Half-way [#26](https://github.com/CMPUT301W26matrix/lottery/issues/26)|
-| US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event | 8 | Medium | Half-way |
+| US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event | 8 | Medium | Half-way [#47](https://github.com/CMPUT301W26matrix/Lottery/issues/47) |
 | US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format | 8 | High | Later [#27](https://github.com/CMPUT301W26matrix/lottery/issues/27) |
-| US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | 7 | Medium | Later |
-| US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 7 | Medium | Half-way |
-| US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | 7 | Medium | Later |
+| US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | 7 | Medium | Later [#48](https://github.com/CMPUT301W26matrix/Lottery/issues/48) |
+| US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 7 | Medium | Half-way [#49](https://github.com/CMPUT301W26matrix/Lottery/issues/49) |
+| US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | 7 | Medium | Later [#50](https://github.com/CMPUT301W26matrix/Lottery/issues/50) |
 
 ## Administrator's User Story
 | ID | User Story | Story Points | Risk Level | Release |
