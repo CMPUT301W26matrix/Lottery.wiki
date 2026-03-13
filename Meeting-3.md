@@ -1,4 +1,4 @@
-# February 27, 2026 Meet Up
+# February 26, 2026 Meet Up
 
 ## Members attending:
 
@@ -12,4 +12,9 @@
 - [x] Youjia Zhao 
 
 ## Takeaways
-- Placeholder
+- Talk about part 3's deliverables standard
+- We need to incorporate all Part 2 feedback and complete any missing items
+- For each user story, write tests before starting implementation
+- Add required JavaDoc and meaningful comments
+- Prepare a demo that shows the application working properly
+- Each group member will be assigned at least 4 user stories
