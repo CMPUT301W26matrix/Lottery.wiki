@@ -12,9 +12,11 @@
 - [x] Youjia Zhao 
 
 ## Takeaways
-- Check the progress of part 3
-- Talk about part 2's deliverable
-- Add more standard about part 3's deliverable
-- Youhao and Henil will work on administrator user story
-- Youjia and Taocheng will work on organizer user story
-- Zoha and Subhana will work on entrant user story
+- Add unit test and android test for every class/user story
+- Add UML for the class we created, this can be auto generated
+- Create a release/half-checkpoint branch for part 3
+- Firebase status code refactor
+- Add missing meeting notes
+- Link related user story to the UI mock wiki
+- CRC missing database..... and other class
+- Keep working on the assigned user stories
