@@ -1,5 +1,5 @@
 UPDATE MVC
-CRC 1: User MVC Pattern \
+**CRC 1: User MVC Pattern **\
 Model:
 |     |  User |
 | ----------- | ----------- |
@@ -25,7 +25,7 @@ Controller:
 | 3. Stores session information in SharedPreferences  |     FirebaseUser  |
 | 4. initialize sign in page view |FirebaseFirestore|
 ***
-CRC 2: Entrant MVC Pattern \
+**CRC 2: Entrant MVC Pattern **\
 Model:
 |       | Entrant |
 | ----------- | ----------- |
@@ -91,7 +91,7 @@ Controller:
 | 2. store waiting list  and status(non-invited/invited/cancelled/accepted)||
 
 ***
-CRC : Notification MVC Pattern \
+**CRC : Notification MVC Pattern** \
 Model: 
 |    8.   | Notification |
 | ----------- | ----------- |
