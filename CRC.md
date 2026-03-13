@@ -1,12 +1,29 @@
 UPDATE MVC
-
+CRC 1: User MVC Pattern
+Model:
 | 1      |  User |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
 | 1. Store a unique id number| Entrant |
 | 2. Record profile info(like name, email and phone number)| Organizer        |
-| 3. password(encrypted by SHA 256)        | Admin        |
+| 3. password_hash        | Admin        |
 | 4. store device info( to identified by user's device)| Notification |
+View:
+| 1      |  GeneralSignInActivity |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. authenticates users with Firebase Auth using email/password| User |
+| 2. navigate users to the start page according to their roleche| FirebaseAuth  |
+| 3. Stores session information in SharedPreferences  |    FirebaseUser    |
+| 4. initialize sign in page view| FirebaseFirestore |
+controller:
+| 1      |  GeneralSignInActivity |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. authenticates users with Firebase Auth using email/password| User |
+| 2. navigate users to the start page according to their roleche| FirebaseAuth       |
+| 3. Stores session information in SharedPreferences  |     FirebaseUser  |
+| 4. initialize sign in page view |FirebaseFirestore|
 ***
 | 2      | Entrant |
 | ----------- | ----------- |
