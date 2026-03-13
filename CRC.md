@@ -1,4 +1,4 @@
-UPDATE MVC
+UPDATE MVC \
 **CRC 1: User MVC Pattern **\
 Model:
 |     |  User |
