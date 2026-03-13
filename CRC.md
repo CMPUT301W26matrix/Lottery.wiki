@@ -107,6 +107,22 @@ View:\
 | 1. display notification list   | NotificaitonsActivity      |
 | | |NotificaitonAdapter|
 ***
+|     | activity_notifications |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display notification list   | NotificaitonsActivity      |
+| | |NotificaitonAdapter|
+***
+|     | notification_item |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display notification details  | notificationAdapter      |
+***
+|     | notification_fragment |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display a textinput for organizer to enter the message   | notificaitonFragment      |
+***
 Controller: \
 |      | NotificationsActivity |
 | ----------- | ----------- |
@@ -115,8 +131,27 @@ Controller: \
 | 2. status of a notification(read/unread) | FirebaseFireStore|
 | 3. recipient decision  |   |
 ***
+|      | NotificationFragment |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. pass notification content  to  |    entrantsListActivity  |
+| 2. ask organizer input the content they want to send ||
+***
+|      | NotificationAdapter |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. bind notifications data to a view   | item_notification      |
+***
+
+
+
+
+
+
+
 **CRC :Admin** \
-Model: None(using User, Event)
+Model: None(using User, Event)\
+***
 View:
 |      |  activity_admin_browse_events|
 | ----------- | ----------- |
