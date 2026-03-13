@@ -47,6 +47,7 @@ View:
 | 1. rendering entrants to a list   | Entrant       |
 | 2. display a button for organizer to display details| details_fragment |
 ***
+Controller: 
 |       | entrantsListActivity |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
@@ -54,6 +55,11 @@ View:
 | 2. sent different data collections to adapter to redering the list| details_fragment |
 |3. commit the sampling result to the db|sample_fragment|
 |4. display entrants location on the map | view_location|
+***
+||sampleFragment|
+| ----------- | ----------- |
+|1. prompt organizer to decide total number of entrants withdraw from waited list|entrantsListActivity|
+|2. send the number back to entrantsListActivity for it to handle with db||
 ***
 CRC 3: Controller MVC Pattern \
 Controller:
@@ -78,35 +84,25 @@ Controller:
 | 10. set number of attendees for sampling||
 | 11. draw a replacement applicant when a elected applicant cancels/rejects.||
 ***
-| 4.      |  Admin|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. remove events/profiles/images/organizers   | Text        |
-| 2. view events/profiles/images/logs of all notifications sent to entrants by organizers||
-***
 |  5.     |  Event|
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
 | 1. store info(name, description, a time and place, registration start time and end time, optional promotional poster(url), organizer, entrants, attendees (accepted), price per person, topic(faciliate filter by interests), event capacity)   | Text        |
 | 2. store waiting list  and status(non-invited/invited/cancelled/accepted)||
-***
-|   6.    |  SamplingService|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. provide an algorithm to fairly sample an invitation list given the waiting list and capacity  | Event(call it to get invitation list when registration end)       |
-***
-|    7.   | WaitingList |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. add/delete entrant   | Text        |
-| 2. provide capacity check when adding a new entrant||
 
-
+***
+CRC : Notification MVC Pattern \
+Model: 
 |    8.   | Notification |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. Send notifications to user (win /lose /cancelled /updates   | User        |
-| 2. Notification Preference (email/app/message) |Entrant    |
-| 3. Receive request from Organizer to notify entrants  | Organizer   |
-| 4. Trigger notifications after sampling results    | Sampling Service |
-| 5. Keep record of sent notifications (for admin logs) | Event   |
+| 1. notification content   | NotificaitonActivity      |
+| 2. status of a notification(read/unread) | FirebaseFireStore|
+| 3. recipient decision  |   |
+***
+***
+| 4.      |  Admin|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. remove events/profiles/images/organizers   | Text        |
+| 2. view events/profiles/images/logs of all notifications sent to entrants by organizers||
