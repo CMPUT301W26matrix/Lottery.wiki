@@ -30,10 +30,11 @@ Controller:
 | 3. Stores session information in SharedPreferences  |     FirebaseUser  |
 | 4. initialize sign in page view |FirebaseFirestore|
 ***
-|      |  activity_entrant_registration/ activity_organizer_registration |
+|      |  Entrant/OrganizerRegistrationActivity |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. display textInput for user to enter their info for registration| Entrant/OrganizerRegistrationActivity |
+| 1. check and store the registration data| activity_entrant_registration/ activity_organizer_registration |
+||firebaseFirestore|
 ***
 **CRC 2: Entrant MVC Pattern**\
 Model:
