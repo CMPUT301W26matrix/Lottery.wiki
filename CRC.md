@@ -15,8 +15,8 @@ View:
 | Responsibilities      | Collaborators    |
 | 1. display textInput for user to enter their info for authenticate| GeneralSignInActivity |
 | 2. display a button for user to authenticate and navigate to start page if authenticated|   |
-controller:
 ***
+controller:
 |     |  GeneralSignInActivity |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
