@@ -1,27 +1,25 @@
 UPDATE MVC
 CRC 1: User MVC Pattern
 Model:
-| 1      |  User |
+|     |  User |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
 | 1. Store a unique id number| Entrant |
-| 2. Record profile info(like name, email and phone number)| Organizer        |
+| 2. Record profile info(like name, email and phone number)|  FirebaseFirestore    |
 | 3. password_hash        | Admin        |
-| 4. store device info( to identified by user's device)| Notification |
+| 4. store device info( to identified by user's device)| |
 ***
 View:
 ***
-| 1      |  GeneralSignInActivity |
+|      |  activity_general_sign_in |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. authenticates users with Firebase Auth using email/password| User |
-| 2. navigate users to the start page according to their roleche| FirebaseAuth  |
-| 3. Stores session information in SharedPreferences  |    FirebaseUser    |
-| 4. initialize sign in page view| FirebaseFirestore |
+| 1. display textInput for user to enter their info for authenticate| GeneralSignInActivity |
+| 2. display a button for user to authenticate and navigate to start page if authenticated|   |
 ***
 controller:
 ***
-| 1      |  GeneralSignInActivity |
+|     |  GeneralSignInActivity |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
 | 1. authenticates users with Firebase Auth using email/password| User |
@@ -29,14 +27,34 @@ controller:
 | 3. Stores session information in SharedPreferences  |     FirebaseUser  |
 | 4. initialize sign in page view |FirebaseFirestore|
 ***
-| 2      | Entrant |
+CRC 2: Entrant MVC Pattern
+Model:
+|       | Entrant |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. store waiting list that the entrant registered for   | User        |
-| 2. join/leave waiting list| Event |
-| 3. accept/decline the invitation||
-| 4. manage notification preferrence(via email, message or app)||
-
+| 1. sotre location when they registered   | User        |
+| 2. store registration time/ (invited time/cancelled time/signed up time if possible) ||
+| 3. store userid, username(faciliate rendering)||
+***
+View:
+|       | entrants_list |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. rendering entrants to a list   | Entrant       |
+| 2. display a button for organizer to display details| entrant_details_fragment |
+***
+|       | entrant_details_fragment |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. rendering entrants to a list   | Entrant       |
+| 2. display a button for organizer to display details| details_fragment |
+***
+Controller:
+|       | invitedListAdapter etc. 4 list adapter |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. rendering entrants of a specific type to a list   | Entrant       |
+| | details_fragment |
 ***
 | 3      | Organizer |
 | ----------- | ----------- |
