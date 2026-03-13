@@ -1,5 +1,5 @@
 UPDATE MVC
-CRC 1: User MVC Pattern
+CRC 1: User MVC Pattern \
 Model:
 |     |  User |
 | ----------- | ----------- |
@@ -16,7 +16,7 @@ View:
 | 1. display textInput for user to enter their info for authenticate| GeneralSignInActivity |
 | 2. display a button for user to authenticate and navigate to start page if authenticated|   |
 ***
-controller:
+Controller:
 |     |  GeneralSignInActivity |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
@@ -25,7 +25,7 @@ controller:
 | 3. Stores session information in SharedPreferences  |     FirebaseUser  |
 | 4. initialize sign in page view |FirebaseFirestore|
 ***
-CRC 2: Entrant MVC Pattern
+CRC 2: Entrant MVC Pattern \
 Model:
 |       | Entrant |
 | ----------- | ----------- |
