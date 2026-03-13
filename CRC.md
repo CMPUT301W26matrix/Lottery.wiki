@@ -47,6 +47,15 @@ View:
 | 1. rendering entrants to a list   | Entrant       |
 | 2. display a button for organizer to display details| details_fragment |
 ***
+|       | entrantsListActivity |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. fetch data from firebase   | Entrant       |
+| 2. sent different data collections to adapter to redering the list| details_fragment |
+|3. commit the sampling result to the db|sample_fragment|
+|4. display entrants location on the map | view_location|
+***
+CRC 3: Controller MVC Pattern \
 Controller:
 |       | invitedListAdapter etc. 4 list adapter |
 | ----------- | ----------- |
