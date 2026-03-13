@@ -93,16 +93,69 @@ Controller:
 ***
 **CRC : Notification MVC Pattern** \
 Model: 
-|    8.   | Notification |
+|     | Notification |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
 | 1. notification content   | NotificaitonActivity      |
 | 2. status of a notification(read/unread) | FirebaseFireStore|
 | 3. recipient decision  |   |
 ***
-***
-| 4.      |  Admin|
+View:\
+|     | activity_notifications |
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. remove events/profiles/images/organizers   | Text        |
-| 2. view events/profiles/images/logs of all notifications sent to entrants by organizers||
+| 1. display notification list   | NotificaitonsActivity      |
+| | |NotificaitonAdapter|
+***
+Controller: \
+|      | NotificationsActivity |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. notification content   | NotificaitonActivity      |
+| 2. status of a notification(read/unread) | FirebaseFireStore|
+| 3. recipient decision  |   |
+***
+**CRC :Admin** \
+Model: None(using User, Event)
+View:
+|      |  activity_admin_browse_events|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display all  events | AdminBrowseEventsActivity        |
+***
+|      |  activity_browse_profiles|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display all  users | AdminBrowseProfilesActivity       |
+***
+|      |  activity_admin_event_details |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display event details|  AdminEventDetailsActivity|
+***
+|      |  activity_admin_sign_in |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display textInput for admins to enter their info for authenticate| AdminSignInActivity |
+***
+Controller:
+|      |  AdminBrowseEventsActivity|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. fetch all events | FirebaseFirestore        |
+***
+|      |  AdminBrowseProfilesActivity|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. fetch all users | FirebaseFirestore        |
+***
+|      |  AdminSignInActivity |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. authentication | FirebaseFirestore        |
+***
+|      | AdminEventDetailsActivity|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. fetch event deatils | FirebaseFirestore        |
+| 2. delete event in the db if needed| Event|
