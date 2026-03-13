@@ -16,6 +16,11 @@ View:
 | 1. display textInput for user to enter their info for authenticate| GeneralSignInActivity |
 | 2. display a button for user to authenticate and navigate to start page if authenticated|   |
 ***
+|      |  activity_entrant_registration/ activity_organizer_registration |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display textInput for user to enter their info for registration| Entrant/OrganizerRegistrationActivity |
+***
 Controller:
 |     |  GeneralSignInActivity |
 | ----------- | ----------- |
@@ -24,6 +29,11 @@ Controller:
 | 2. navigate users to the start page according to their roleche| FirebaseAuth       |
 | 3. Stores session information in SharedPreferences  |     FirebaseUser  |
 | 4. initialize sign in page view |FirebaseFirestore|
+***
+|      |  activity_entrant_registration/ activity_organizer_registration |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display textInput for user to enter their info for registration| Entrant/OrganizerRegistrationActivity |
 ***
 **CRC 2: Entrant MVC Pattern**\
 Model:
@@ -91,7 +101,7 @@ Controller:
 | 2. store waiting list  and status(non-invited/invited/cancelled/accepted)||
 
 ***
-**CRC : Notification MVC Pattern** \
+**CRC : Notification MVC Pattern** 
 Model: 
 |     | Notification |
 | ----------- | ----------- |
@@ -149,8 +159,8 @@ Controller: \
 
 
 
-**CRC :Admin** \
-Model: None(using User, Event)\
+**CRC :Admin** 
+Model: None(using User, Event)
 ***
 View:
 |      |  activity_admin_browse_events|
