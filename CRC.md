@@ -72,7 +72,6 @@ Controller:
 |1. prompt organizer to decide total number of entrants withdraw from waited list|entrantsListActivity|
 |2. send the number back to entrantsListActivity for it to handle with db||
 ***
-CRC 3: Controller MVC Pattern \
 Controller:
 |       | invitedListAdapter etc. 4 list adapter |
 | ----------- | ----------- |
@@ -80,29 +79,81 @@ Controller:
 | 1. rendering entrants of a specific type to a list   | Entrant       |
 | | details_fragment |
 ***
-| 3      | Organizer |
+CRC 3: Event Controller MVC Pattern \
+Model
+|     |  Event|
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. create event and generate QR code, upload/update poster  | Text        |
-| 2. set a registration period for created event||
-| 3. view entrants in the list(text and visual)||
-| 4. manage notification preferrence(via email, message or app)||
-| 5. enable/disable the geolocation requirement||
-| 6. notify entrants on specific point(e.g. won the lottery/selected/cancelled/final registered)||
-| 7. view a list of all chosen entrants who are invited to apply/cancelled/finally registered||
-| 8. export final list in CSV format||
-| 9. cancel entrants that did not sign up for the event||
-| 10. set number of attendees for sampling||
-| 11. draw a replacement applicant when a elected applicant cancels/rejects.||
+| 1. store info(name, description, a time and place, registration start time and end time, optional promotional poster(url), organizer, entrants, attendees (accepted), price per person, topic(faciliate filter by interests), event capacity etc.)   | OrganizerCreateEventActivity        |
+| 2. store waiting list  and status(non-invited/invited/cancelled/accepted)|OrganizerEventDetailsActivity|
+||FirebaseFirestore|
 ***
-|  5.     |  Event|
+View:
+|   |  activity_organizer_create_event|
 | ----------- | ----------- |
 | Responsibilities      | Collaborators    |
-| 1. store info(name, description, a time and place, registration start time and end time, optional promotional poster(url), organizer, entrants, attendees (accepted), price per person, topic(faciliate filter by interests), event capacity)   | Text        |
-| 2. store waiting list  and status(non-invited/invited/cancelled/accepted)||
+| 1. display create event form  | OrganizerCreateEventActivity        |
+| 2. button for QR code generation||
+***
+|   |  dialog_organizer_upload_poster|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. preview selected poster  | OrganizerCreateEventActivity        |
+| 2. browse photos||
+***
+|   |  activity_organizer_browse_events|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display events list owned by organizer | OrganizerBrowseEventsActivity        |
+***
+|   |  activity_organizer_event_details|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display events details | OrganizerEventDetailsActivity        |
+***
+|   |  item_event|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. display a event card | EventAdapter|
+***
+Controller:
+|   |  EventAdapter|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. bind event data to view | item_event     |
+***
+|   |  OrganizerEventDetailsActivity|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. set details of event| entrantsListView       |
+| 2. implement switch to view waiting list of the event ||
+***
+|   |  OrganizerBrowseEventsActivity|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. set events list owned by organizer | OrganizerEventDetailsActivity        |
+| 2. set summary of events owned by organizer ||
+| 3. set the navigation bar |FirebaseFirestore|
+***
+|   |  OrganizerCreateEventActivity |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1.  Provides UI for entering event details (Title, Date, Capacity, etc.)| FirebaseFirestore        |
+| 2.  Handles both creation of new events and editing of existing ones | QRCodeUtils |
+| 3.  Enforces business rules such as registration deadline validation and waiting list limit enforcement |   Event  |
+| 4.  Manages promotional QR code generation and poster selection ||
+***
+|   |  EventValidationUtils |
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. validating event-related data.| OrganizerCreateEventActivity|
+***
+| | EventValidationUtils|
+| ----------- | ----------- |
+| Responsibilities      | Collaborators    |
+| 1. Provides methods to generate unique QR content strings and render them as Bitmaps|OrganizerCreateEventActivity|
 
-***
-**CRC : Notification MVC Pattern** 
+**CRC 4: Notification MVC Pattern** 
 Model: 
 |     | Notification |
 | ----------- | ----------- |
@@ -153,14 +204,7 @@ Controller: \
 | Responsibilities      | Collaborators    |
 | 1. bind notifications data to a view   | item_notification      |
 ***
-
-
-
-
-
-
-
-**CRC :Admin** 
+**CRC 5:Admin MVC Pattern** 
 Model: None(using User, Event)
 ***
 View:
