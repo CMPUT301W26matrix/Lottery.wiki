@@ -3,13 +3,17 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 ### General User Role UI Screen Descriptions
 
 <img width="1222" height="720" alt="Common User Role UI Screen Descriptions" src="https://github.com/user-attachments/assets/5e67beee-88ba-4ca0-aa08-4b57f2a68745" />
-Related User Story: [US 01.07.01](https://github.com/CMPUT301W26matrix/Lottery/issues/41)
+Related User Story: 
+
+[US 01.07.01](https://github.com/CMPUT301W26matrix/Lottery/issues/41)
 
 ### Entrant User Role UI Screen Descriptions
 
 <img width="2229" height="1180" alt="Entrant User Role UI Description (1)" src="https://github.com/user-attachments/assets/e3d6202e-9730-40ef-b308-394028974898" />
 <img width="3100" height="800" alt="Entrant User Role UI Description (2)" src="https://github.com/user-attachments/assets/8d326ce6-7ebc-438f-9756-1d118f1eb30e" />
-"Event Details Screen: Accept/Decline" Screen related User Stories: [US 01.05.02](https://github.com/CMPUT301W26matrix/Lottery/issues/35), [US 01.05.03](https://github.com/CMPUT301W26matrix/Lottery/issues/36), and [US 01.06.02](https://github.com/CMPUT301W26matrix/Lottery/issues/38)
+"Event Details Screen: Accept/Decline" Screen related User Stories: 
+
+[US 01.05.02](https://github.com/CMPUT301W26matrix/Lottery/issues/35), [US 01.05.03](https://github.com/CMPUT301W26matrix/Lottery/issues/36), and [US 01.06.02](https://github.com/CMPUT301W26matrix/Lottery/issues/38)
 
 <img width="2186" height="1105" alt="Entrant User Role UI Description (3)" src="https://github.com/user-attachments/assets/53828fd4-4aed-47c0-a796-5f523d0be932" />
 <img width="2186" height="1105" alt="Entrant User Role UI Description (4)" src="https://github.com/user-attachments/assets/d20bfce5-b635-4044-bc47-e8005553adda" />
