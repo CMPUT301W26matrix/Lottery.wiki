@@ -7,13 +7,12 @@ PAGE RESERVED FOR :User Interface Mockups and Storyboard Sequences
 
 ### Entrant User Role UI Screen Descriptions
 
-<img width="1590" height="670" alt="Entrant User Role UI Screen Descriptions (1)" src="https://github.com/user-attachments/assets/a4b91d58-e434-49d2-bd62-a421d5ceb6e0" />
-<img width="1601" height="650" alt="Entrant User Role UI Screen Descriptions (2)" src="https://github.com/user-attachments/assets/10e5eb45-90eb-4116-9654-8a2c84ff2c73" />
-<img width="1601" height="670" alt="Entrant User Role UI Screen Descriptions (3)" src="https://github.com/user-attachments/assets/69abfc0d-9b01-4da7-9016-495c232d1eff" />
-<img width="1601" height="670" alt="Entrant User Role UI Screen Descriptions (4)" src="https://github.com/user-attachments/assets/9b186bca-84d5-4283-bf6d-ed668185f5b8" />
-<img width="1601" height="660" alt="Entrant User Role UI Screen Descriptions (5)" src="https://github.com/user-attachments/assets/e71d44d2-0253-45d5-b205-6e39ddc57b7e" />
-<img width="1180" height="750" alt="Entrant User Role UI Screen Descriptions (6)" src="https://github.com/user-attachments/assets/0ee094bc-85c1-4dcc-94a7-566749208adf" />
-
+<img width="2229" height="1180" alt="Entrant User Role UI Description (1)" src="https://github.com/user-attachments/assets/e3d6202e-9730-40ef-b308-394028974898" />
+<img width="3100" height="800" alt="Entrant User Role UI Description (2)" src="https://github.com/user-attachments/assets/8d326ce6-7ebc-438f-9756-1d118f1eb30e" />
+<img width="2186" height="1105" alt="Entrant User Role UI Description (3)" src="https://github.com/user-attachments/assets/53828fd4-4aed-47c0-a796-5f523d0be932" />
+<img width="2186" height="1105" alt="Entrant User Role UI Description (4)" src="https://github.com/user-attachments/assets/d20bfce5-b635-4044-bc47-e8005553adda" />
+<img width="2186" height="1125" alt="Entrant User Role UI Description (5)" src="https://github.com/user-attachments/assets/2d8f460c-74c8-4791-8761-6ee69618ec55" />
+<img width="2226" height="1072" alt="Entrant User Role UI Description (6)" src="https://github.com/user-attachments/assets/99fa31a3-f8f5-41f8-a4d0-44b69cd90b69" />
 
 ### Entrant User Role UI Storyboard Sequences
 
