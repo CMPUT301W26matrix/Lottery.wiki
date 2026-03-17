@@ -24,6 +24,8 @@ The backlog will evolve as the project progresses.
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | Completed [#3](https://github.com/CMPUT301W26matrix/lottery/issues/3) |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | Later [#4](https://github.com/CMPUT301W26matrix/lottery/issues/4) |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability | 5 | Medium | Later [#54](https://github.com/CMPUT301W26matrix/lottery/issues/54) |
+| US 01.01.05 | As an entrant, I want to search for events by keyword to find events based on my interests | 7 | Medium | Later [#88](https://github.com/CMPUT301W26matrix/Lottery/issues/88) |
+| US 01.01.06 | As an entrant, I want to use keyword search with filtering to narrow my event search | 5 | Medium | Later [#90](https://github.com/CMPUT301W26matrix/Lottery/issues/90) |
 | US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | 8 | High | Later [#55](https://github.com/CMPUT301W26matrix/lottery/issues/55) |
 | US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | 7 | Medium | Later [#56](https://github.com/CMPUT301W26matrix/lottery/issues/56) |
 | US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not | 5 | Medium | Later [#57](https://github.com/CMPUT301W26matrix/lottery/issues/57) |
