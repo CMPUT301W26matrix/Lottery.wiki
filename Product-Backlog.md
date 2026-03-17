@@ -38,9 +38,14 @@ The backlog will evolve as the project progresses.
 | US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 6 | High | Completed [#36](https://github.com/CMPUT301W26matrix/lottery/issues/36) |
 | US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event | 5 | Low | Later [#61](https://github.com/CMPUT301W26matrix/lottery/issues/61) |
 | US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process | 7 | Medium | Later [#62](https://github.com/CMPUT301W26matrix/lottery/issues/62) |
+| US 01.05.06 | As an entrant, I want to receive a notification that I’ve been invited to join the waiting list for a private event | 7 | Medium | Later |
+| US 01.05.07 | As an entrant, I want to accept or decline an invitation to join the waiting list for a private event | 6 | High | Later |
 | US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code | 9 | High | Half-way [#37](https://github.com/CMPUT301W26matrix/lottery/issues/37) |
 | US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details | 6 | High | Completed [#38](https://github.com/CMPUT301W26matrix/lottery/issues/38) |
 | US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 9 | Medium | Completed [#41](https://github.com/CMPUT301W26matrix/lottery/issues/41) |
+| US 01.08.01 | As an entrant, I want to post a comment on an event | 8 | Low | Later |
+| US 01.08.02 | As an entrant, I want to view comments on an event | 8 | Low | Later |
+| US 01.09.01 | As an entrant, I want to receive a notification if I have been invited to be a co-organizer for an event | 8 | High | Later |
 
 
 ## Organizer's User Story
