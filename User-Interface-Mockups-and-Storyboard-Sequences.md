@@ -27,7 +27,7 @@ Related User Story:
 (Entrant who uses the app without registering will be identified by their device instead of account details)
 <img width="1698" height="670" alt="Entrant Storyboard (2)" src="https://github.com/user-attachments/assets/bf0dc3f9-b79b-4117-9a54-905175557d1a" />
 <img width="1352" height="770" alt="Entrant Storyboard (3)" src="https://github.com/user-attachments/assets/bf64fbd4-fd0a-4cd1-bda6-c7a60a08c479" />
-<img width="1235" height="879" alt="Entrant Storyboard (4)" src="https://github.com/user-attachments/assets/f4a971f7-1c14-4410-8195-f5193e7274d4" />
+<img width="1380" height="1500" alt="Entrant Storyboard (4 0)" src="https://github.com/user-attachments/assets/f3a226cc-de8f-4b2c-bb39-bec21fa0d193" />
 <img width="1366" height="776" alt="Entrant Storyboard (5)" src="https://github.com/user-attachments/assets/359b0a13-701f-4b23-80b1-7e86865da77f" />
 <img width="1366" height="795" alt="Entrant Storyboard (6)" src="https://github.com/user-attachments/assets/b4c61747-f0ef-4fe0-b627-a4c540529dc8" />
 <img width="1376" height="787" alt="Entrant Storyboard (7)" src="https://github.com/user-attachments/assets/6bb5a998-36e3-4058-b6ae-0beb57a4fe7f" />
