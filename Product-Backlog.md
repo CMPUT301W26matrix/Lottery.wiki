@@ -23,7 +23,7 @@ The backlog will evolve as the project progresses.
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | 10 | High | Completed [#2](https://github.com/CMPUT301W26matrix/lottery/issues/2) |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | 9 | High | Completed [#3](https://github.com/CMPUT301W26matrix/lottery/issues/3) |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 7 | Medium | Later [#4](https://github.com/CMPUT301W26matrix/lottery/issues/4) |
-| US 01.01.04 | As an entrant, I want to filter events based on my interests and availability | 5 | Medium | Later [#54](https://github.com/CMPUT301W26matrix/lottery/issues/54) |
+| US 01.01.04 | As an entrant, I want to filter events based on my availability and event capacity | 5 | Medium | Later [#54](https://github.com/CMPUT301W26matrix/lottery/issues/54) |
 | US 01.01.05 | As an entrant, I want to search for events by keyword to find events based on my interests | 7 | Medium | Later [#88](https://github.com/CMPUT301W26matrix/Lottery/issues/88) |
 | US 01.01.06 | As an entrant, I want to use keyword search with filtering to narrow my event search | 5 | Medium | Later [#90](https://github.com/CMPUT301W26matrix/Lottery/issues/90) |
 | US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | 8 | High | Later [#55](https://github.com/CMPUT301W26matrix/lottery/issues/55) |
@@ -52,7 +52,9 @@ The backlog will evolve as the project progresses.
 
 | ID | User Story | Story Points | Risk Level | Release |
 |----|------------|--------------|------------|---------|
-| US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | Half-way [#15](https://github.com/CMPUT301W26matrix/lottery/issues/15) |
+| US 02.01.01 | As an organizer I want to create a new public event and generate a unique promotional QR code that links to the event description and event poster in the app | 10 | High | Final [#15](https://github.com/CMPUT301W26matrix/lottery/issues/15) |
+| US 02.01.02 | As an organizer, I want to create a private event that is not visible on the event listing and does not generate a promotional QR code | 7 | High | Later [#97](https://github.com/CMPUT301W26matrix/lottery/issues/97) |
+| US 02.01.03 | As an organizer, I want to invite specific entrants to a private event’s waiting list by searching via name, phone number and/or email | 7 | High | Later [#98](https://github.com/CMPUT301W26matrix/lottery/issues/98) |
 | US 02.01.04 | As an organizer, I want to set a registration period | 7 | Medium | Half-way [#16](https://github.com/CMPUT301W26matrix/lottery/issues/16) |
 | US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | Half-way [#17](https://github.com/CMPUT301W26matrix/lottery/issues/17) |
 | US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from | 9 | High | Later [#18](https://github.com/CMPUT301W26matrix/lottery/issues/18) |
