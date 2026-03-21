@@ -38,6 +38,12 @@ Related User Story:
 
 ### Organizer User Role UI Storyboard Sequences
 
+<img width="2548" height="10800" alt="Organizer UI Storyboard Re-design" src="https://github.com/user-attachments/assets/3e6d7f10-46ce-443b-8c67-ae25beff4bc3" />
+
+
+
+
+
 <img width="1768" height="1713" alt="Group 121(1)" src="https://github.com/user-attachments/assets/36395fbf-e164-4464-9750-7ff46aae25fe" />
 <img width="1408" height="1780" alt="Frame 26 (1)" src="https://github.com/user-attachments/assets/648587ee-d5c4-4f68-bb82-d003cf8a705c" />
 <img width="1354" height="1829" alt="location" src="https://github.com/user-attachments/assets/68faaa7f-3175-4c94-827c-92aee23894d4" />
