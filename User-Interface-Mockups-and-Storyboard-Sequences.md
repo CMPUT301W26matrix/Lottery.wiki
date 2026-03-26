@@ -30,12 +30,7 @@ Related User Story:
 
 ### Admin User Role UI Storyboard Sequences
 
-<img width="1898" height="600" alt="Admin Storyboard (1)" src="https://github.com/user-attachments/assets/40461de7-2fab-4156-a223-008dc7909e1f" />
-<img width="1516" height="663" alt="Admin Storyboard (2)" src="https://github.com/user-attachments/assets/d9a8e128-8a40-48ae-b0c7-412f4b41ef21" />
-<img width="1901" height="600" alt="Admin Storyboard (3)" src="https://github.com/user-attachments/assets/66e47cdf-dfa6-40f2-807a-1ca4d8e7690d" />
-<img width="1125" height="665" alt="Admin Storyboard (4)" src="https://github.com/user-attachments/assets/b18eb4cd-042a-4b63-97be-8cf33a5e9f2e" />
-<img width="1116" height="642" alt="Admin Storyboard (5)" src="https://github.com/user-attachments/assets/579ad6fb-7419-4bcd-ae12-0a755c840f2b" />
-<img width="1122" height="647" alt="Admin Storyboard (6)" src="https://github.com/user-attachments/assets/f0acffaa-2a8c-4fb5-88b8-fc4652a2d305" />
+<img width="2190" height="4161" alt="admin updated user stories" src="https://github.com/user-attachments/assets/bfa8f5b6-b80c-422d-87e8-71af6b1953be" />
 
 ##### 
 
