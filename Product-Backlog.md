@@ -8,13 +8,12 @@
 ## Introduction
 
 This product backlog describes the current set of user stories for the Lottery Event Application.
-It is aligned with the published "Project Problem Description" dated `2025-08-26`.
 
 Risk level represents the relative implementation effort and importance of the feature to the core functionality of the application.
 
 Story points reflect the technical and implementation risks associated with each feature, including uncertainty, system integration complexity, and potential development challenges. Assessed on a scale from 1 to 10.
 
-Release reflects the intended checkpoint from the existing project planning records. Newly added stories that were missing from the older backlog are marked `Final`.
+Release reflects the intended checkpoint from the existing project planning records.
 
 ## Entrant's User Story
 
