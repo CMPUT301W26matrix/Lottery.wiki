@@ -16,3 +16,4 @@
 - Keep working on the Part 4's new user story
 - Keep working on the UI iteration
 - Keep working on the functionality addition
+- Resolve the problems carried from previous parts
