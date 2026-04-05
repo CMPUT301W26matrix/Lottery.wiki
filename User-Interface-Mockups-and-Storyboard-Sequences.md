@@ -719,7 +719,8 @@ The following storyboard sequences show how the implemented interface supports m
 <p align="center">
   <img src="images/organizer_event_details.png" width="30%">
   <img src="images/entrants_management.png" width="30%">
-  <img src="images/entrants_management_updated.png" width="30%">
+  <img src="images/entrants_management_updated_sample.png" width="30%">
+  <img src="images/entrants_management_updated_invited.png" width="30%">
 </p>
 
 ---
