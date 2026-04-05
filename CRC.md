@@ -6,12 +6,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>User (Entity)</strong></td>
+    <td colspan="2" align="center"><strong>User (Model)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -33,12 +32,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>Event (Entity)</strong></td>
+    <td colspan="2" align="center"><strong>Event (Model)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -60,12 +58,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>EntrantEvent (Entity / Relationship)</strong></td>
+    <td colspan="2" align="center"><strong>EntrantEvent (Model)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -87,12 +84,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>NotificationItem (Entity)</strong></td>
+    <td colspan="2" align="center"><strong>NotificationItem (Model)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -114,12 +110,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>InvitationFlowUtil (Control)</strong></td>
+    <td colspan="2" align="center"><strong>InvitationFlowUtil (Controller)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -141,12 +136,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>WaitlistPromotionUtil (Control)</strong></td>
+    <td colspan="2" align="center"><strong>WaitlistPromotionUtil (Controller)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -168,12 +162,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>OrganizerCreateEventActivity (Boundary)</strong></td>
+    <td colspan="2" align="center"><strong>OrganizerCreateEventActivity (View)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -195,12 +188,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>EntrantQrScanActivity (Boundary)</strong></td>
+    <td colspan="2" align="center"><strong>EntrantQrScanActivity (View)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -222,12 +214,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>EntrantEventDetailsActivity (Boundary)</strong></td>
+    <td colspan="2" align="center"><strong>EntrantEventDetailsActivity (View)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -249,12 +240,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>EntrantsListActivity (Boundary / Control)</strong></td>
+    <td colspan="2" align="center"><strong>EntrantsListActivity (View / Controller)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
@@ -276,12 +266,11 @@
 
 <table>
   <tr>
-    <td width="58%">&nbsp;</td>
-    <td width="42%"><strong>AdminBrowseProfilesActivity (Boundary / Control)</strong></td>
+    <td colspan="2" align="center"><strong>AdminBrowseProfilesActivity (View / Controller)</strong></td>
   </tr>
   <tr>
-    <td><strong>Responsibilities</strong></td>
-    <td><strong>Collaborators</strong></td>
+    <td width="58%"><strong>Responsibilities</strong></td>
+    <td width="42%"><strong>Collaborators</strong></td>
   </tr>
   <tr>
     <td>
