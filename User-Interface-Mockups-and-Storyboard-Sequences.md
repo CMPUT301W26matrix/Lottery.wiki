@@ -122,6 +122,7 @@ This section documents the current implemented user interface of the Lottery Eve
 
 <p align="center">
   <img src="images/entrant_notifications.png" width="38%">
+  <img src="images/entrant_my_events_waitlisted.png" width="38%">
 </p>
 
 <table>
