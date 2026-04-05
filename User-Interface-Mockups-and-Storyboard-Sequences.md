@@ -31,7 +31,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>US 01.02.01, US 01.07.01 [Add requirement IDs here]</td>
+    <td>US 01.02.01, US 01.07.01</td>
   </tr>
 </table>
 
