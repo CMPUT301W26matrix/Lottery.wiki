@@ -13,7 +13,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 1. Role Entry / Main Entry Screen
 
 <p align="center">
-  <img src="images/role_entry.png" width="78%">
+  <img src="images/role_entry.png" width="38%">
 </p>
 
 <table>
@@ -40,7 +40,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 2. Entrant Dashboard
 
 <p align="center">
-  <img src="images/entrant_dashboard.png" width="78%">
+  <img src="images/entrant_dashboard.png" width="38%">
 </p>
 
 <table>
@@ -67,7 +67,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 3. Entrant Event Details (Before Joining)
 
 <p align="center">
-  <img src="images/entrant_event_details_before.png" width="78%">
+  <img src="images/entrant_event_details_before.png" width="38%">
 </p>
 
 <table>
@@ -94,7 +94,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 4. Entrant Event Details (After State Update)
 
 <p align="center">
-  <img src="images/entrant_event_details_after.png" width="78%">
+  <img src="images/entrant_event_details_after.png" width="38%">
 </p>
 
 <table>
@@ -121,7 +121,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 5. Entrant Notifications Inbox
 
 <p align="center">
-  <img src="images/entrant_notifications.png" width="78%">
+  <img src="images/entrant_notifications.png" width="38%">
 </p>
 
 <table>
@@ -148,7 +148,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 6. Entrant QR Scanner
 
 <p align="center">
-  <img src="images/entrant_qr_scan.png" width="78%">
+  <img src="images/entrant_qr_scan.png" width="38%">
 </p>
 
 <table>
@@ -175,7 +175,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 7. Entrant Profile Management
 
 <p align="center">
-  <img src="images/entrant_profile.png" width="78%">
+  <img src="images/entrant_profile.png" width="38%">
 </p>
 
 <table>
@@ -204,7 +204,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 8. Organizer Dashboard
 
 <p align="center">
-  <img src="images/organizer_dashboard.png" width="78%">
+  <img src="images/organizer_dashboard.png" width="38%">
 </p>
 
 <table>
@@ -231,7 +231,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 9. Organizer Create Event
 
 <p align="center">
-  <img src="images/organizer_create_event.png" width="78%">
+  <img src="images/organizer_create_event.png" width="38%">
 </p>
 
 <table>
@@ -258,7 +258,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 10. Organizer Event Details
 
 <p align="center">
-  <img src="images/organizer_event_details.png" width="78%">
+  <img src="images/organizer_event_details.png" width="38%">
 </p>
 
 <table>
@@ -285,7 +285,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 11. Entrants Management
 
 <p align="center">
-  <img src="images/entrants_management.png" width="78%">
+  <img src="images/entrants_management.png" width="38%">
 </p>
 
 <table>
@@ -312,7 +312,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 12. Organizer Notifications
 
 <p align="center">
-  <img src="images/organizer_notifications.png" width="78%">
+  <img src="images/organizer_notifications.png" width="38%">
 </p>
 
 <table>
@@ -339,7 +339,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 13. Organizer QR Code Detail
 
 <p align="center">
-  <img src="images/organizer_qr_detail.png" width="78%">
+  <img src="images/organizer_qr_detail.png" width="38%">
 </p>
 
 <table>
@@ -365,23 +365,25 @@ This section documents the current implemented user interface of the Lottery Eve
 
 ### Admin Screens
 
-#### 14. Admin Hub
+---
+
+#### 14. Admin Browse Events
 
 <p align="center">
-  <img src="images/admin_hub.png" width="78%">
+  <img src="images/admin_browse_events.png" width="40%">
 </p>
 
 <table>
   <tr>
     <td width="22%"><strong>Purpose</strong></td>
-    <td width="78%">Serves as the administrator entry page and central access point for moderation tools.</td>
+    <td width="78%">Allows administrators to review event records and moderate event-related content across the system.</td>
   </tr>
   <tr>
     <td><strong>Important Elements</strong></td>
     <td>
-      1. Navigation into moderation-related screens<br>
-      2. Access to browse profiles and browse events<br>
-      3. Role-specific administrative actions
+      1. Event list for administrator review<br>
+      2. Access to event-specific moderation actions<br>
+      3. Oversight of event content in the system
     </td>
   </tr>
   <tr>
@@ -395,13 +397,13 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 15. Admin Browse Profiles
 
 <p align="center">
-  <img src="images/admin_browse_profiles.png" width="78%">
+  <img src="images/admin_browse_profiles.png" width="40%">
 </p>
 
 <table>
   <tr>
     <td width="22%"><strong>Purpose</strong></td>
-    <td width="78%">Allows administrators to review user profiles and perform moderation-related actions.</td>
+    <td width="78%">Allows administrators to review user profiles and perform moderation-related actions when needed.</td>
   </tr>
   <tr>
     <td><strong>Important Elements</strong></td>
@@ -419,23 +421,77 @@ This section documents the current implemented user interface of the Lottery Eve
 
 ---
 
-#### 16. Admin Browse Events
+#### 16. Admin Images
 
 <p align="center">
-  <img src="images/admin_browse_events.png" width="78%">
+  <img src="images/admin_images.png" width="40%">
 </p>
 
 <table>
   <tr>
     <td width="22%"><strong>Purpose</strong></td>
-    <td width="78%">Allows administrators to review event records and moderate event-related content.</td>
+    <td width="78%">Allows administrators to review uploaded images in the system, such as posters or profile-related visual content.</td>
   </tr>
   <tr>
     <td><strong>Important Elements</strong></td>
     <td>
-      1. Event list for admin review<br>
-      2. Access to event-specific moderation actions<br>
-      3. Oversight of event content across the system
+      1. Image list or gallery for administrator review<br>
+      2. Centralized access to uploaded visual content<br>
+      3. Administrative oversight of image-related records
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Requirement References</strong></td>
+    <td>[Add requirement IDs here]</td>
+  </tr>
+</table>
+
+---
+
+#### 17. Admin Logs
+
+<p align="center">
+  <img src="images/admin_logs.png" width="40%">
+</p>
+
+<table>
+  <tr>
+    <td width="22%"><strong>Purpose</strong></td>
+    <td width="78%">Displays system log information for administrative review and supports overall monitoring of application activity.</td>
+  </tr>
+  <tr>
+    <td><strong>Important Elements</strong></td>
+    <td>
+      1. Log list or log record display<br>
+      2. Administrative visibility into recorded system activity<br>
+      3. Centralized review of event- or notification-related log information
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Requirement References</strong></td>
+    <td>[Add requirement IDs here]</td>
+  </tr>
+</table>
+
+---
+
+#### 18. Admin Settings
+
+<p align="center">
+  <img src="images/admin_settings.png" width="40%">
+</p>
+
+<table>
+  <tr>
+    <td width="22%"><strong>Purpose</strong></td>
+    <td width="78%">Displays administrator account information and provides account-related actions such as editing the profile, switching roles, and logging out.</td>
+  </tr>
+  <tr>
+    <td><strong>Important Elements</strong></td>
+    <td>
+      1. Administrator identity and account information<br>
+      2. Role-switching actions such as <strong>Switch to Entrant</strong> and <strong>Switch to Organizer</strong><br>
+      3. Account management controls such as profile editing and logout
     </td>
   </tr>
   <tr>
