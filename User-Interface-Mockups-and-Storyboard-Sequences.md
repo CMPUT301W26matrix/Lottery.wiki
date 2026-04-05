@@ -31,7 +31,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 01.02.01, US 01.07.01 [Add requirement IDs here]</td>
   </tr>
 </table>
 
@@ -58,7 +58,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 01.01.04, US 01.01.05, US 01.01.06</td>
   </tr>
 </table>
 
@@ -85,7 +85,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 01.01.01, US 01.05.04, US 01.05.05, US 01.06.02, US 01.08.01, US 01.08.02</td>
   </tr>
 </table>
 
@@ -112,7 +112,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 01.01.02[Add requirement IDs here]</td>
   </tr>
 </table>
 
@@ -140,7 +140,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.02.03, US 01.01.03, US 01.05.01, US 01.05.06, US 01.05.07, 01.09.01, US 01.05.03, US 01.05.02</td>
   </tr>
 </table>
 
@@ -167,7 +167,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>01.06.01</td>
   </tr>
 </table>
 
@@ -190,11 +190,12 @@ This section documents the current implemented user interface of the Lottery Eve
       1. Profile fields such as name and contact information<br>
       2. Avatar editing controls<br>
       3. Preference toggles such as geolocation and notifications
+      4. Lottery guidelines
     </td>
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 01.02.02, US 01.02.04, US 01.05.05, US 01.04.03</td>
   </tr>
 </table>
 
