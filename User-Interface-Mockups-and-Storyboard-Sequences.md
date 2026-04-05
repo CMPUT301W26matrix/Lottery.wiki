@@ -390,7 +390,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 03.01.01, US 03.04.01, US 03.10.01</td>
   </tr>
 </table>
 
@@ -417,7 +417,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 03.02.01, US 03.05.01, US 03.07.01</td>
   </tr>
 </table>
 
@@ -444,7 +444,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 03.03.01, US 03.06.01</td>
   </tr>
 </table>
 
@@ -471,7 +471,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 03.08.01</td>
   </tr>
 </table>
 
@@ -498,7 +498,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
+    <td>US 03.09.01</td>
   </tr>
 </table>
 
