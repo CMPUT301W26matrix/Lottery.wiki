@@ -726,7 +726,30 @@ The following storyboard sequences show how the implemented interface supports m
 
 ---
 
-## 2.4 Coverage Summary
+## 2.4 Role-Based Flow Overviews
+
+<p>
+The following overview diagrams summarize the main implemented flows for entrants, organizers, and administrators. They provide a high-level view of role-based navigation before the more detailed storyboard sequences shown below.
+</p>
+
+### Entrant Flow Overview
+<p align="center">
+  <img src="images/entrant_flow_overview_with_stories.png" width="95%">
+</p>
+
+### Organizer Flow Overview
+<p align="center">
+  <img src="images/organizer_flow_overview_with_stories.png" width="95%">
+</p>
+
+### Administrator Flow Overview
+<p align="center">
+  <img src="images/admin_flow_overview_with_stories.png" width="95%">
+</p>
+
+---
+
+## 2.5 Coverage Summary
 
 <p>
 Together, the mockups and storyboard sequences above cover the main implemented user interface of the completed application. They demonstrate entrant-side browsing and participation, QR-based access, invitation handling, organizer-side event creation and entrant management, and administrator-side moderation support.
