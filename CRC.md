@@ -1,251 +1,298 @@
-UPDATE MVC \
-**CRC 1: User MVC Pattern** \
-Model:
-|     |  User |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. Store a unique id number| Entrant |
-| 2. Record profile info(like name, email and phone number)|  FirebaseFirestore    |
-| 3. password_hash        | Admin        |
-| 4. store device info( to identified by user's device)| |
-***
-View:
-|      |  activity_general_sign_in |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display textInput for user to enter their info for authenticate| GeneralSignInActivity |
-| 2. display a button for user to authenticate and navigate to start page if authenticated|   |
-***
-|      |  activity_entrant_registration/ activity_organizer_registration |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display textInput for user to enter their info for registration| Entrant/OrganizerRegistrationActivity |
-***
-Controller:
-|     |  GeneralSignInActivity |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. authenticates users with Firebase Auth using email/password| User |
-| 2. navigate users to the start page according to their roleche| FirebaseAuth       |
-| 3. Stores session information in SharedPreferences  |     FirebaseUser  |
-| 4. initialize sign in page view |FirebaseFirestore|
-***
-|      |  Entrant/OrganizerRegistrationActivity |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. check and store the registration data| activity_entrant_registration/ activity_organizer_registration |
-||firebaseFirestore|
-***
-**CRC 2: Entrant MVC Pattern**\
-Model:
-|       | Entrant |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. sotre location when they registered   | User        |
-| 2. store registration time/ (invited time/cancelled time/signed up time if possible) ||
-| 3. store userid, username(faciliate rendering)||
-***
-View:
-|       | entrants_list |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. rendering entrants to a list   | Entrant       |
-| 2. display a button for organizer to display details| entrant_details_fragment |
-***
-|       | entrant_details_fragment |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. rendering entrants to a list   | Entrant       |
-| 2. display a button for organizer to display details| details_fragment |
-***
-Controller: 
-|       | entrantsListActivity |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. fetch data from firebase   | Entrant       |
-| 2. sent different data collections to adapter to redering the list| details_fragment |
-|3. commit the sampling result to the db|sample_fragment|
-|4. display entrants location on the map | view_location|
-***
-||sampleFragment|
-| ----------- | ----------- |
-|1. prompt organizer to decide total number of entrants withdraw from waited list|entrantsListActivity|
-|2. send the number back to entrantsListActivity for it to handle with db||
-***
-Controller:
-|       | invitedListAdapter etc. 4 list adapter |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. rendering entrants of a specific type to a list   | Entrant       |
-| | details_fragment |
-***
-CRC 3: Event Controller MVC Pattern \
-Model
-|     |  Event|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. store info(name, description, a time and place, registration start time and end time, optional promotional poster(url), organizer, entrants, attendees (accepted), price per person, topic(faciliate filter by interests), event capacity etc.)   | OrganizerCreateEventActivity        |
-| 2. store waiting list  and status(non-invited/invited/cancelled/accepted)|OrganizerEventDetailsActivity|
-||FirebaseFirestore|
-***
-View:
-|   |  activity_organizer_create_event|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display create event form  | OrganizerCreateEventActivity        |
-| 2. button for QR code generation||
-***
-|   |  dialog_organizer_upload_poster|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. preview selected poster  | OrganizerCreateEventActivity        |
-| 2. browse photos||
-***
-|   |  activity_organizer_browse_events|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display events list owned by organizer | OrganizerBrowseEventsActivity        |
-***
-|   |  activity_organizer_event_details|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display events details | OrganizerEventDetailsActivity        |
-***
-|   |  item_event|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display a event card | EventAdapter|
-***
-Controller:
-|   |  EventAdapter|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. bind event data to view | item_event     |
-***
-|   |  OrganizerEventDetailsActivity|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. set details of event| entrantsListView       |
-| 2. implement switch to view waiting list of the event ||
-***
-|   |  OrganizerBrowseEventsActivity|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. set events list owned by organizer | OrganizerEventDetailsActivity        |
-| 2. set summary of events owned by organizer ||
-| 3. set the navigation bar |FirebaseFirestore|
-***
-|   |  OrganizerCreateEventActivity |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1.  Provides UI for entering event details (Title, Date, Capacity, etc.)| FirebaseFirestore        |
-| 2.  Handles both creation of new events and editing of existing ones | QRCodeUtils |
-| 3.  Enforces business rules such as registration deadline validation and waiting list limit enforcement |   Event  |
-| 4.  Manages promotional QR code generation and poster selection ||
-***
-|   |  EventValidationUtils |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. validating event-related data.| OrganizerCreateEventActivity|
-***
-| | EventValidationUtils|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. Provides methods to generate unique QR content strings and render them as Bitmaps|OrganizerCreateEventActivity|
+# CRC Cards
 
-**CRC 4: Notification MVC Pattern** 
-Model: 
-|     | Notification |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. notification content   | NotificaitonActivity      |
-| 2. status of a notification(read/unread) | FirebaseFireStore|
-| 3. recipient decision  |   |
-***
-View:\
-|     | activity_notifications |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display notification list   | NotificaitonsActivity      |
-| | |NotificaitonAdapter|
-***
-|     | activity_notifications |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display notification list   | NotificaitonsActivity      |
-| | |NotificaitonAdapter|
-***
-|     | notification_item |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display notification details  | notificationAdapter      |
-***
-|     | notification_fragment |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display a textinput for organizer to enter the message   | notificaitonFragment      |
-***
-Controller: \
-|      | NotificationsActivity |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. notification content   | NotificaitonActivity      |
-| 2. status of a notification(read/unread) | FirebaseFireStore|
-| 3. recipient decision  |   |
-***
-|      | NotificationFragment |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. pass notification content  to  |    entrantsListActivity  |
-| 2. ask organizer input the content they want to send ||
-***
-|      | NotificationAdapter |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. bind notifications data to a view   | item_notification      |
-***
-**CRC 5:Admin MVC Pattern** 
-Model: None(using User, Event)
-***
-View:
-|      |  activity_admin_browse_events|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display all  events | AdminBrowseEventsActivity        |
-***
-|      |  activity_browse_profiles|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display all  users | AdminBrowseProfilesActivity       |
-***
-|      |  activity_admin_event_details |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display event details|  AdminEventDetailsActivity|
-***
-|      |  activity_admin_sign_in |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. display textInput for admins to enter their info for authenticate| AdminSignInActivity |
-***
-Controller:
-|      |  AdminBrowseEventsActivity|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. fetch all events | FirebaseFirestore        |
-***
-|      |  AdminBrowseProfilesActivity|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. fetch all users | FirebaseFirestore        |
-***
-|      |  AdminSignInActivity |
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. authentication | FirebaseFirestore        |
-***
-|      | AdminEventDetailsActivity|
-| ----------- | ----------- |
-| Responsibilities      | Collaborators    |
-| 1. fetch event deatils | FirebaseFirestore        |
-| 2. delete event in the db if needed| Event|
+---
+
+## CRC 1: User
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>User (Entity)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Store profile, contact, and preference data.<br>
+      2. Maintain role information for entrant, organizer, and admin.<br>
+      3. Represent user identity throughout event participation flows.
+    </td>
+    <td>
+      1. Event<br>
+      2. EntrantEvent<br>
+      3. NotificationItem
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 2: Event
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>Event (Entity)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Store event details such as title, capacity, and deadlines.<br>
+      2. Define event rules, registration conditions, and QR-related data.<br>
+      3. Act as the central object for creation, browsing, and selection.
+    </td>
+    <td>
+      1. User<br>
+      2. EntrantEvent<br>
+      3. OrganizerCreateEventActivity
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 3: EntrantEvent
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>EntrantEvent (Entity / Relationship)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Represent the relationship between an entrant and an event.<br>
+      2. Track statuses such as waitlisted, invited, accepted, and cancelled.<br>
+      3. Store participation data such as timestamps and optional location.
+    </td>
+    <td>
+      1. User<br>
+      2. Event<br>
+      3. InvitationFlowUtil
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 4: NotificationItem
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>NotificationItem (Entity)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Represent a message or alert sent to a user.<br>
+      2. Store read status, timestamps, and related event information.<br>
+      3. Support communication between the system and participants.
+    </td>
+    <td>
+      1. User<br>
+      2. Event<br>
+      3. InvitationFlowUtil
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 5: InvitationFlowUtil
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>InvitationFlowUtil (Control)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Control valid status transitions in the invitation workflow.<br>
+      2. Keep entrant participation states consistent across the system.<br>
+      3. Separate lottery state logic from interface-level code.
+    </td>
+    <td>
+      1. EntrantEvent<br>
+      2. Event<br>
+      3. WaitlistPromotionUtil
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 6: WaitlistPromotionUtil
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>WaitlistPromotionUtil (Control)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Promote the next eligible entrant when a spot becomes available.<br>
+      2. Preserve capacity limits and waitlist consistency during updates.<br>
+      3. Trigger follow-up actions after a successful promotion.
+    </td>
+    <td>
+      1. EntrantEvent<br>
+      2. Event<br>
+      3. NotificationItem
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 7: OrganizerCreateEventActivity
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>OrganizerCreateEventActivity (Boundary)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Provide the organizer interface for creating and editing events.<br>
+      2. Collect event details and submit them to the system.<br>
+      3. Support setup features such as poster and QR-related data.
+    </td>
+    <td>
+      1. User<br>
+      2. Event<br>
+      3. OrganizerEventDetailsActivity
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 8: EntrantQrScanActivity
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>EntrantQrScanActivity (Boundary)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Let entrants scan and decode event QR codes.<br>
+      2. Identify the event linked to the scanned code.<br>
+      3. Route the user into the correct event participation flow.
+    </td>
+    <td>
+      1. Event<br>
+      2. EntrantEventDetailsActivity<br>
+      3. User
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 9: EntrantEventDetailsActivity
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>EntrantEventDetailsActivity (Boundary)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Display detailed event information to entrants.<br>
+      2. Let entrants join, leave, accept, or decline when allowed.<br>
+      3. Update visible actions based on current participation status.
+    </td>
+    <td>
+      1. User<br>
+      2. Event<br>
+      3. EntrantEvent
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 10: EntrantsListActivity
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>EntrantsListActivity (Boundary / Control)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Show organizer-side entrant groups such as waitlisted and invited.<br>
+      2. Support selection, notification, and participant management actions.<br>
+      3. Present the operational side of the lottery workflow.
+    </td>
+    <td>
+      1. Event<br>
+      2. EntrantEvent<br>
+      3. WaitlistPromotionUtil
+    </td>
+  </tr>
+</table>
+
+---
+
+## CRC 11: AdminBrowseProfilesActivity
+
+<table>
+  <tr>
+    <td width="58%">&nbsp;</td>
+    <td width="42%"><strong>AdminBrowseProfilesActivity (Boundary / Control)</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Responsibilities</strong></td>
+    <td><strong>Collaborators</strong></td>
+  </tr>
+  <tr>
+    <td>
+      1. Allow administrators to browse and review user profiles.<br>
+      2. Support moderation-related actions for system oversight.<br>
+      3. Provide administrative access across the user management flow.
+    </td>
+    <td>
+      1. User<br>
+      2. AdminProfileActivity<br>
+      3. AdminBrowseEventsActivity
+    </td>
+  </tr>
+</table>
