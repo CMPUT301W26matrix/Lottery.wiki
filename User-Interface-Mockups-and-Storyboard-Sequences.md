@@ -13,7 +13,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 1. Role Entry / Main Entry Screen
 
 <p align="center">
-  <img src="images/role_entry.png" width="78%">
+  <img src="images/role_entry.png" width="42%">
 </p>
 
 <table>
