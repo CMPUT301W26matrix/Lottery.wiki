@@ -13,7 +13,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 1. Role Entry / Main Entry Screen
 
 <p align="center">
-  <img src="images/role_entry.png" width="42%">
+  <img src="images/role_entry.png" width="38%">
 </p>
 
 <table>
@@ -40,7 +40,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 2. Entrant Dashboard
 
 <p align="center">
-  <img src="images/entrant_dashboard.png" width="78%">
+  <img src="images/entrant_dashboard.png" width="38%">
 </p>
 
 <table>
@@ -67,7 +67,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 3. Entrant Event Details (Before Joining)
 
 <p align="center">
-  <img src="images/entrant_event_details_before.png" width="78%">
+  <img src="images/entrant_event_details_before.png" width="38%">
 </p>
 
 <table>
@@ -94,7 +94,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 4. Entrant Event Details (After State Update)
 
 <p align="center">
-  <img src="images/entrant_event_details_after.png" width="78%">
+  <img src="images/entrant_event_details_after.png" width="38%">
 </p>
 
 <table>
@@ -121,7 +121,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 5. Entrant Notifications Inbox
 
 <p align="center">
-  <img src="images/entrant_notifications.png" width="78%">
+  <img src="images/entrant_notifications.png" width="38%">
 </p>
 
 <table>
@@ -148,7 +148,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 6. Entrant QR Scanner
 
 <p align="center">
-  <img src="images/entrant_qr_scan.png" width="78%">
+  <img src="images/entrant_qr_scan.png" width="38%">
 </p>
 
 <table>
@@ -175,7 +175,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 7. Entrant Profile Management
 
 <p align="center">
-  <img src="images/entrant_profile.png" width="78%">
+  <img src="images/entrant_profile.png" width="38%">
 </p>
 
 <table>
@@ -204,7 +204,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 8. Organizer Dashboard
 
 <p align="center">
-  <img src="images/organizer_dashboard.png" width="78%">
+  <img src="images/organizer_dashboard.png" width="38%">
 </p>
 
 <table>
@@ -231,7 +231,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 9. Organizer Create Event
 
 <p align="center">
-  <img src="images/organizer_create_event.png" width="78%">
+  <img src="images/organizer_create_event.png" width="38%">
 </p>
 
 <table>
@@ -258,7 +258,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 10. Organizer Event Details
 
 <p align="center">
-  <img src="images/organizer_event_details.png" width="78%">
+  <img src="images/organizer_event_details.png" width="38%">
 </p>
 
 <table>
@@ -285,7 +285,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 11. Entrants Management
 
 <p align="center">
-  <img src="images/entrants_management.png" width="78%">
+  <img src="images/entrants_management.png" width="38%">
 </p>
 
 <table>
@@ -312,7 +312,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 12. Organizer Notifications
 
 <p align="center">
-  <img src="images/organizer_notifications.png" width="78%">
+  <img src="images/organizer_notifications.png" width="38%">
 </p>
 
 <table>
@@ -339,7 +339,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 13. Organizer QR Code Detail
 
 <p align="center">
-  <img src="images/organizer_qr_detail.png" width="78%">
+  <img src="images/organizer_qr_detail.png" width="38%">
 </p>
 
 <table>
@@ -368,7 +368,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 14. Admin Hub
 
 <p align="center">
-  <img src="images/admin_hub.png" width="78%">
+  <img src="images/admin_hub.png" width="38%">
 </p>
 
 <table>
@@ -395,7 +395,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 15. Admin Browse Profiles
 
 <p align="center">
-  <img src="images/admin_browse_profiles.png" width="78%">
+  <img src="images/admin_browse_profiles.png" width="38%">
 </p>
 
 <table>
@@ -422,7 +422,7 @@ This section documents the current implemented user interface of the Lottery Eve
 #### 16. Admin Browse Events
 
 <p align="center">
-  <img src="images/admin_browse_events.png" width="78%">
+  <img src="images/admin_browse_events.png" width="38%">
 </p>
 
 <table>
