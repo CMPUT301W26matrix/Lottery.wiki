@@ -767,6 +767,6 @@ Together, the mockups and storyboard sequences above cover the main implemented 
   </tr>
   <tr>
     <td>Administrative moderation</td>
-    <td>Admin Hub, Admin Browse Profiles, Admin Browse Events</td>
+    <td>Admin Browse Events, Admin Browse Profiles, Admin Images, Admin Logs, Admin Settings</td>
   </tr>
 </table>
