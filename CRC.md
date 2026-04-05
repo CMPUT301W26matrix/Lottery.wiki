@@ -9,6 +9,7 @@ the view layer is mainly represented by Android XML layouts and UI components,
 and the controller layer is implemented by activities and control classes that handle user actions and workflow logic.
 </p>
 ---
+
 ## CRC 1: User
 
 <table>
@@ -303,6 +304,7 @@ and the controller layer is implemented by activities and control classes that h
     </td>
   </tr>
 </table>
+
 ---
 <table>
   <tr>
