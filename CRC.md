@@ -301,10 +301,6 @@
 
 ## MVC Mapping
 
-<p>
-Although the CRC cards above are organized mainly using an Entity–Control–Boundary perspective, the project can also be understood using an MVC-style structure. In this system, the <strong>Model</strong> layer stores the core application data and state, the <strong>View</strong> layer is mainly represented by Android XML layouts and UI components, and the <strong>Controller</strong> layer is implemented by activities and control classes that handle user input, coordinate workflow logic, and update the model when needed.
-</p>
-
 <table>
   <tr>
     <td width="20%"><strong>MVC Part</strong></td>
@@ -331,7 +327,3 @@ Although the CRC cards above are organized mainly using an Entity–Control–Bo
     </td>
   </tr>
 </table>
-
-<p>
-In practice, some Android activities combine both controller and boundary responsibilities, since they not only respond to user actions but also coordinate communication between the interface and the underlying model objects. Therefore, the project does not follow a strict textbook MVC pattern, but it still demonstrates a clear separation between application data, interface elements, and workflow logic.
-</p>
