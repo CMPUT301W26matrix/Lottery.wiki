@@ -365,36 +365,9 @@ This section documents the current implemented user interface of the Lottery Eve
 
 ### Admin Screens
 
-### Admin Screens
-
-#### 14. Admin Browse Profiles
-
-<p align="center">
-  <img src="images/admin_browse_profiles.png" width="40%">
-</p>
-
-<table>
-  <tr>
-    <td width="22%"><strong>Purpose</strong></td>
-    <td width="78%">Allows administrators to review user profiles and perform moderation-related actions when needed.</td>
-  </tr>
-  <tr>
-    <td><strong>Important Elements</strong></td>
-    <td>
-      1. Profile list for moderation review<br>
-      2. Administrative access to user records<br>
-      3. Entry point to profile-level moderation actions
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
-  </tr>
-</table>
-
 ---
 
-#### 15. Admin Browse Events
+#### 14. Admin Browse Events
 
 <p align="center">
   <img src="images/admin_browse_events.png" width="40%">
@@ -419,7 +392,30 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
 </table>
 
----
+#### 15. Admin Browse Profiles
+
+<p align="center">
+  <img src="images/admin_browse_profiles.png" width="40%">
+</p>
+
+<table>
+  <tr>
+    <td width="22%"><strong>Purpose</strong></td>
+    <td width="78%">Allows administrators to review user profiles and perform moderation-related actions when needed.</td>
+  </tr>
+  <tr>
+    <td><strong>Important Elements</strong></td>
+    <td>
+      1. Profile list for moderation review<br>
+      2. Administrative access to user records<br>
+      3. Entry point to profile-level moderation actions
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Requirement References</strong></td>
+    <td>[Add requirement IDs here]</td>
+  </tr>
+</table>
 
 #### 16. Admin Images
 
