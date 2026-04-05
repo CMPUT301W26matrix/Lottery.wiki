@@ -392,6 +392,8 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
 </table>
 
+---
+
 #### 15. Admin Browse Profiles
 
 <p align="center">
@@ -416,6 +418,8 @@ This section documents the current implemented user interface of the Lottery Eve
     <td>[Add requirement IDs here]</td>
   </tr>
 </table>
+
+---
 
 #### 16. Admin Images
 
