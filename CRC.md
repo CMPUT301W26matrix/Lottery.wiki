@@ -1,14 +1,6 @@
 # CRC Cards
 
 ---
-<p>
-Although the CRC cards above are organized using an Entity-Control-Boundary perspective,
-the project can also be interpreted using an MVC-style structure.
-In this system, the model layer stores application data and state,
-the view layer is mainly represented by Android XML layouts and UI components,
-and the controller layer is implemented by activities and control classes that handle user actions and workflow logic.
-</p>
----
 
 ## CRC 1: User
 
@@ -306,6 +298,13 @@ and the controller layer is implemented by activities and control classes that h
 </table>
 
 ---
+
+## MVC Mapping
+
+<p>
+Although the CRC cards above are organized mainly using an Entity–Control–Boundary perspective, the project can also be understood using an MVC-style structure. In this system, the <strong>Model</strong> layer stores the core application data and state, the <strong>View</strong> layer is mainly represented by Android XML layouts and UI components, and the <strong>Controller</strong> layer is implemented by activities and control classes that handle user input, coordinate workflow logic, and update the model when needed.
+</p>
+
 <table>
   <tr>
     <td width="20%"><strong>MVC Part</strong></td>
@@ -321,7 +320,7 @@ and the controller layer is implemented by activities and control classes that h
     <td><strong>View</strong></td>
     <td>
       activity_main.xml, activity_entrant_event_details.xml, activity_organizer_create_event.xml,
-      activity_admin_browse_profiles.xml, RecyclerView item layouts, dialogs, bottom navigation layouts
+      activity_admin_browse_profiles.xml, RecyclerView item layouts, dialog layouts, and bottom navigation layouts
     </td>
   </tr>
   <tr>
@@ -332,3 +331,7 @@ and the controller layer is implemented by activities and control classes that h
     </td>
   </tr>
 </table>
+
+<p>
+In practice, some Android activities combine both controller and boundary responsibilities, since they not only respond to user actions but also coordinate communication between the interface and the underlying model objects. Therefore, the project does not follow a strict textbook MVC pattern, but it still demonstrates a clear separation between application data, interface elements, and workflow logic.
+</p>
