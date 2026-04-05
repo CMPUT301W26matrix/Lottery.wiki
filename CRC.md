@@ -1,7 +1,14 @@
 # CRC Cards
 
 ---
-
+<p>
+Although the CRC cards above are organized using an Entity-Control-Boundary perspective,
+the project can also be interpreted using an MVC-style structure.
+In this system, the model layer stores application data and state,
+the view layer is mainly represented by Android XML layouts and UI components,
+and the controller layer is implemented by activities and control classes that handle user actions and workflow logic.
+</p>
+---
 ## CRC 1: User
 
 <table>
@@ -293,6 +300,33 @@
       1. User<br>
       2. AdminProfileActivity<br>
       3. AdminBrowseEventsActivity
+    </td>
+  </tr>
+</table>
+---
+<table>
+  <tr>
+    <td width="20%"><strong>MVC Part</strong></td>
+    <td width="80%"><strong>Project Classes / Elements</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Model</strong></td>
+    <td>
+      User, Event, EntrantEvent, NotificationItem
+    </td>
+  </tr>
+  <tr>
+    <td><strong>View</strong></td>
+    <td>
+      activity_main.xml, activity_entrant_event_details.xml, activity_organizer_create_event.xml,
+      activity_admin_browse_profiles.xml, RecyclerView item layouts, dialogs, bottom navigation layouts
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Controller</strong></td>
+    <td>
+      OrganizerCreateEventActivity, EntrantQrScanActivity, EntrantEventDetailsActivity,
+      EntrantsListActivity, AdminBrowseProfilesActivity, InvitationFlowUtil, WaitlistPromotionUtil
     </td>
   </tr>
 </table>
