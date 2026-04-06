@@ -112,7 +112,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>US 01.01.02[Add requirement IDs here]</td>
+    <td>US 01.01.02</td>
   </tr>
 </table>
 
@@ -221,10 +221,6 @@ This section documents the current implemented user interface of the Lottery Eve
       2. Quick access to create, view, and manage events<br>
       3. Navigation into event details and organizer functions
     </td>
-  </tr>
-  <tr>
-    <td><strong>Requirement References</strong></td>
-    <td>[Add requirement IDs here]</td>
   </tr>
 </table>
 
@@ -575,7 +571,7 @@ The following storyboard sequences show how the implemented interface supports m
   </tr>
 </table>
 
-<p><strong>Requirement References:</strong> [Add requirement IDs here]</p>
+<p><strong>Requirement References:</strong> US 01.08.01, US 01.08.02, US 01.01.01, US 01.01.02</p>
 
 <p align="center">
   <img src="images/entrant_dashboard.png" width="23%">
@@ -611,7 +607,7 @@ The following storyboard sequences show how the implemented interface supports m
   </tr>
 </table>
 
-<p><strong>Requirement References:</strong> [Add requirement IDs here]</p>
+<p><strong>Requirement References:</strong> US 01.06.01</p>
 
 <p align="center">
   <img src="images/entrant_dashboard.png" width="30%">
@@ -646,7 +642,7 @@ The following storyboard sequences show how the implemented interface supports m
   </tr>
 </table>
 
-<p><strong>Requirement References:</strong> [Add requirement IDs here]</p>
+<p><strong>Requirement References:</strong> 01.05.01, 01.05.02, 01.05.03, 01.05.04, 01.05.06</p>
 
 <p align="center">
   <img src="images/entrant_notifications.png" width="30%">
@@ -681,7 +677,7 @@ The following storyboard sequences show how the implemented interface supports m
   </tr>
 </table>
 
-<p><strong>Requirement References:</strong> [Add requirement IDs here]</p>
+<p><strong>Requirement References:</strong> US 02.01.01, US 02.01.02, US 02.01.04, US 02.02.03, US 02.03.01, US 02.04.01</p>
 
 <p align="center">
   <img src="images/organizer_dashboard.png" width="30%">
@@ -716,7 +712,7 @@ The following storyboard sequences show how the implemented interface supports m
   </tr>
 </table>
 
-<p><strong>Requirement References:</strong> [Add requirement IDs here]</p>
+<p><strong>Requirement References:</strong> US 02.05.02</p>
 
 <p align="center">
   <img src="images/organizer_event_details.png" width="30%">
