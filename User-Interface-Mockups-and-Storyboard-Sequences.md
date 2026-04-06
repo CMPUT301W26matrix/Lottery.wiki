@@ -305,7 +305,7 @@ This section documents the current implemented user interface of the Lottery Eve
   </tr>
   <tr>
     <td><strong>Requirement References</strong></td>
-    <td>US 02.02.01, US 02.02.02 02.05.02, US 02.05.03,US 02.06.01, US 02.06.02, US 02.06.03, 02.06.05, </td>
+    <td>US 02.02.01, US 02.02.02 02.05.02, US 02.05.03,US 02.06.01, US 02.06.02, US 02.06.03, US 02.06.04, US 02.06.05 </td>
   </tr>
 </table>
 
