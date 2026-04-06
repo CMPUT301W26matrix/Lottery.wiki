@@ -731,17 +731,17 @@ The following overview diagrams summarize the main implemented flows for entrant
 
 ### Entrant Flow Overview
 <p align="center">
-  <img src="images/entrant_flow_overview_with_stories.png" width="95%">
+  <img width="922" height="768" alt="image" src="https://github.com/user-attachments/assets/047e8ed8-6293-4fe7-8460-10336883cdf5" />
 </p>
 
 ### Organizer Flow Overview
 <p align="center">
-  <img src="images/organizer_flow_overview_with_stories.png" width="95%">
+  <img width="808" height="748" alt="image" src="https://github.com/user-attachments/assets/d13a2b33-d708-4185-b1dc-b3845364c702" />
 </p>
 
 ### Administrator Flow Overview
 <p align="center">
-  <img src="images/admin_flow_overview_with_stories.png" width="95%">
+  <img width="821" height="403" alt="image" src="https://github.com/user-attachments/assets/9b3a77f8-432d-4c2a-b521-5f51bb690b80" />
 </p>
 
 ---
