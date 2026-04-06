@@ -87,6 +87,6 @@ Release reflects the intended checkpoint from the existing project planning reco
 | US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary | 7 | High | Completed [#12](https://github.com/CMPUT301W26matrix/lottery/issues/12) |
 | US 03.07.01 | As an administrator I want to remove organizers that violate app policy | 9 | High | Completed [#13](https://github.com/CMPUT301W26matrix/lottery/issues/13) |
 | US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | 7 | Medium | Completed [#14](https://github.com/CMPUT301W26matrix/Lottery/issues/14) |
-| US 03.09.01 | As an administrator, I should also be able to be an organizer and/or an entrant with my admin profile | 7 | Medium | Final [#102](https://github.com/CMPUT301W26matrix/Lottery/issues/102) |
+| US 03.09.01 | As an administrator, I should also be able to be an organizer and/or an entrant with my admin profile | 7 | Medium | Completed [#102](https://github.com/CMPUT301W26matrix/Lottery/issues/102) |
 | US 03.10.01 | As an administrator, I want to remove event comments that violate app policy |6 | Medium | Completed [#103](https://github.com/CMPUT301W26matrix/Lottery/issues/103) |
 
