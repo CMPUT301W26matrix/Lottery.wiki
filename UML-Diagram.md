@@ -13,4 +13,8 @@
 ### Admin UML
 ![admin](https://github.com/user-attachments/assets/f9f00104-a079-4cfe-a90f-36be19dfa0a4)
 
+### Full UML
+![full](https://github.com/user-attachments/assets/73eace00-5ace-4e35-8f52-d543484c8c31")
+
+
 
